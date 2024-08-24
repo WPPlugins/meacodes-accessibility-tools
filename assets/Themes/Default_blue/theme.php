@@ -10,7 +10,7 @@
           <div id="meaAccessibility_tooltip" class="tooltip">
           <button type="button" class="meaAccessibility_propertiesToggle" aria-expanded="false" aria-controls="meaAccessibility_properties" title="<?php echo esc_attr__('Open/Close Accessibility Options', 'meacodes-accessibility-tools'); ?>"></button>
           </div>          
-          <legend class="meaAccessibility_accessibility-text" style="font-size: 18px !important; line-height: 1.2 !important; letter-spacing: normal !important;"> <?php if ($meaAccessibility_accessibilityButtonText === 'Accessibility') { esc_html_e('Accessibility', 'meacodes-accessibility-tools'); } else { echo esc_html($meaAccessibility_accessibilityButtonText); } ?></legend>
+          <legend class="meaAccessibility_accessibility-text" style="font-size: 18px !important; margin-top: 10px !important; line-height: 1.2 !important; letter-spacing: normal !important;"> <?php if ($meaAccessibility_accessibilityButtonText === 'Accessibility') { esc_html_e('Accessibility', 'meacodes-accessibility-tools'); } else { echo esc_html($meaAccessibility_accessibilityButtonText); } ?></legend>
           <?php if (get_option('meaAccessibility_privacy_notice_Fe', true)) : ?>
           <div class="meaAccessibility_GDPR_link" style="font-size: 18px !important; line-height: 0 !important; letter-spacing: normal !important;">
           <a href="#" id="gdprNoticeLink" class="meaAccessibility_GDPR_btn" title="<?php esc_html_e('Click to read GDPR Notice', 'meacodes-accessibility-tools'); ?>"><img src="<?php echo esc_attr($meaAccessibility_GDPR); ?>" alt=""></a>
@@ -135,7 +135,7 @@
             <div class="meaAccessibility_modal" style="font-size: 1rem !important; line-height: 1.2 !important; letter-spacing: normal !important;">           
               <div class="meaAccessibility_modal-content" style="font-size: 1rem !important; line-height: 1.2 !important; letter-spacing: normal !important; margin-top:15px !important;">
                 <span class="meaAccessibility_close" style="font-size: 1rem !important; line-height: 1.2 !important; letter-spacing: normal !important;">&times;</span>
-                <h6 style="font-size: 1rem !important; line-height: 0.1 !important; letter-spacing: normal !important; font-weight: bold;"><?php esc_html_e('GDPR Notice:', 'meacodes-accessibility-tools'); ?></h6>
+                <h6 style="font-size: 1rem !important; line-height: 2 !important; letter-spacing: normal !important; font-weight: bold;"><?php esc_html_e('GDPR Notice:', 'meacodes-accessibility-tools'); ?></h6>
                 <p style="font-size: 1rem !important; line-height: 1.2 !important; letter-spacing: normal !important;"><?php esc_html_e('This plugin uses cookies to enhance your experience and provide personalized accessibility settings. These cookies are stored in your browser and allow us to remember your preferences for font size, color schemes, and other accessibility features. By using this plugin, you consent to the use of cookies for these purposes. You can delete or block cookies in your browser settings at any time. Please note that doing so may affect your experience on the site.', 'meacodes-accessibility-tools'); ?></p>
               </div>
             </div>
