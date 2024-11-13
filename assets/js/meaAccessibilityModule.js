@@ -257,19 +257,37 @@ jQuery(document).ready(function(e) {
                 }));
     }),
     document.addEventListener("DOMContentLoaded", function() {
-        document.getElementById("gdprNoticeLink").addEventListener("click", function() {
-                (document.getElementById("gdprNoticeModal").style.display = "block"), document.getElementById("gdprNoticeLink").classList.add("active");
-            }),
-            document.querySelector(".meaAccessibility_close").addEventListener("click", function() {
-                (document.getElementById("gdprNoticeModal").style.display = "none"), document.getElementById("gdprNoticeLink").classList.remove("active");
-            }),
-            document.getElementById("gdprNoticeModal").addEventListener("click", function() {
-                (document.getElementById("gdprNoticeModal").style.display = "none"), document.getElementById("gdprNoticeLink").classList.remove("active");
-            }),
-            document.querySelector(".meaAccessibility_modal-content").addEventListener("click", function(e) {
+        // Check if gdprNoticeLink element exists before adding event listeners
+        const gdprNoticeLink = document.getElementById("gdprNoticeLink");
+        const gdprNoticeModal = document.getElementById("gdprNoticeModal");
+        const closeModalButton = document.querySelector(".meaAccessibility_close");
+        const modalContent = document.querySelector(".meaAccessibility_modal-content");
+    
+        if (gdprNoticeLink && gdprNoticeModal && closeModalButton && modalContent) {
+            // Open modal and add 'active' class to gdprNoticeLink
+            gdprNoticeLink.addEventListener("click", function() {
+                gdprNoticeModal.style.display = "block";
+                gdprNoticeLink.classList.add("active");
+            });
+    
+            // Close modal and remove 'active' class from gdprNoticeLink
+            closeModalButton.addEventListener("click", function() {
+                gdprNoticeModal.style.display = "none";
+                gdprNoticeLink.classList.remove("active");
+            });
+    
+            // Close modal if clicking outside modal content
+            gdprNoticeModal.addEventListener("click", function() {
+                gdprNoticeModal.style.display = "none";
+                gdprNoticeLink.classList.remove("active");
+            });
+    
+            // Prevent click events inside modal content from closing modal
+            modalContent.addEventListener("click", function(e) {
                 e.stopPropagation();
             });
-    }),
+        }
+    }),    
     jQuery(document).ready(function(e) {
         e(document).on("mousemove", function(a) {
             var t = a.clientY;
