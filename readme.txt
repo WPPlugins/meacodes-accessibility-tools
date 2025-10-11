@@ -4,7 +4,7 @@ Donate link: https://meacodes.com/donate/
 Tags: accessibility, a11y, Section 508, wcag, toolbar
 Requires at least: 4.0
 Tested up to: 6.8
-Stable tag: 1.0.7
+Stable tag: 1.0.8
 Requires PHP: 5.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -126,3 +126,6 @@ We truly appreciate any contribution you can make.
 * Improved responsive design and accessibility throughout admin interface
 * Enhanced security with proper input sanitization and output escaping
 * Fixed WordPress Coding Standards compliance issues
+
+= 1.0.8 =
+* Fix admin css in RTL
