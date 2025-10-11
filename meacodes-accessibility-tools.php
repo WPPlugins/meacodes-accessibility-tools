@@ -3,7 +3,7 @@
 Plugin Name: Meacodes Accessibility Tools
 Plugin URI: https://www.meacodes.com/accessibility
 Description:This is an accessibility tools for people with disabilities to use the web easily.
-Version: 1.0.6
+Version: 1.0.7
 Author: Meacodes
 Author URI: https://www.meacodes.com
 License: GPLv2 or later
@@ -12,7 +12,7 @@ Text Domain: meacodes-accessibility-tools
 Domain Path: /languages
 */
 defined('ABSPATH') || exit;
-define('meaAccessibility_PLUGIN_VERSION', '1.0.6');
+define('meaAccessibility_PLUGIN_VERSION', '1.0.7');
 register_activation_hook( __FILE__, 'meaAccessibility_activation_function' );
 // Set default options
 function meaAccessibility_activation_function() {
@@ -91,6 +91,7 @@ add_submenu_page(
 }
 require_once(plugin_dir_path(__FILE__) . 'assets/Themes/Default_blue/theme.php');
 require_once plugin_dir_path(__FILE__) . 'assets/admin/admin-theme.php';
+require_once plugin_dir_path(__FILE__) . 'includes/class-admin-banner.php';
 function meaAccessibility_enqueue_admin_assets() {
   wp_enqueue_style('mea-admin-styles', plugin_dir_url(__FILE__) . 'assets/admin/css/meacodes_acc_admin.css', array(), meaAccessibility_PLUGIN_VERSION);
   if (is_rtl()) {
@@ -98,6 +99,9 @@ function meaAccessibility_enqueue_admin_assets() {
   }
 }
 add_action('admin_enqueue_scripts', 'meaAccessibility_enqueue_admin_assets');
+
+// Initialize the admin banner
+new Meacodes_Admin_Banner();
 // Callback function to render plugin settings page
 function meaAccessibility_settings_page_callback() {
   ?><?php meaAccessibility_admin_thm(); ?><?php
@@ -144,7 +148,7 @@ function meaAccessibility_reset_settings_callback() {
 }
 function meaAccessibility_admin_init() {
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_header_text', 'sanitize_text_field');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_selected_position');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_selected_position', 'sanitize_text_field');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_background_color', 'sanitize_hex_color');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_labels_color', 'sanitize_hex_color');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_divider_line_color', 'sanitize_hex_color');
@@ -152,7 +156,7 @@ function meaAccessibility_admin_init() {
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_accent_color', 'sanitize_hex_color');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_buttons_hover_color', 'sanitize_hex_color');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_buttons_color', 'sanitize_hex_color');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_copyright_text', 'sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_copyright_text', 'sanitize_text_field');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_font_size_Fe', 'sanitize_boolean');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_line_height_Fe', 'sanitize_boolean');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_letter_spacing_Fe', 'sanitize_boolean');

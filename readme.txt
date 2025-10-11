@@ -3,8 +3,8 @@ Contributors: Meacodes
 Donate link: https://meacodes.com/donate/
 Tags: accessibility, a11y, Section 508, wcag, toolbar
 Requires at least: 4.0
-Tested up to: 6.7
-Stable tag: 1.0.6
+Tested up to: 6.8
+Stable tag: 1.0.7
 Requires PHP: 5.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -116,3 +116,13 @@ We truly appreciate any contribution you can make.
 
 = 1.0.6 =
 * Added conditional checks to prevent JavaScript errors on pages where `gdprNoticeLink` and other related elements are missing.
+
+= 1.0.7 =
+* Added promotional banner system with 24-hour dismissal functionality
+* Modernized admin dashboard with beautiful green theme and glassmorphism design special for airdrop campaign
+* Added airdrop campaign banner to promote Version 2 launch
+* Removed external links (Documentation, Support, Donation, Changelog) from admin header
+* Updated footer with company branding and clickable company link
+* Improved responsive design and accessibility throughout admin interface
+* Enhanced security with proper input sanitization and output escaping
+* Fixed WordPress Coding Standards compliance issues
