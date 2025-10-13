@@ -3,8 +3,8 @@
 Plugin Name: Meacodes Accessibility Tools
 Plugin URI: https://www.meacodes.com/accessibility
 Description:This is an accessibility tools for people with disabilities to use the web easily.
-Version: 1.0.8
-Author: Meacodes
+Version: 1.1.0
+Author: Meacodes Development Solutions
 Author URI: https://www.meacodes.com
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -12,7 +12,7 @@ Text Domain: meacodes-accessibility-tools
 Domain Path: /languages
 */
 defined('ABSPATH') || exit;
-define('meaAccessibility_PLUGIN_VERSION', '1.0.8');
+define('meaAccessibility_PLUGIN_VERSION', '1.1.0');
 register_activation_hook( __FILE__, 'meaAccessibility_activation_function' );
 // Set default options
 function meaAccessibility_activation_function() {
@@ -115,6 +115,10 @@ function meaAccessibility_reset_settings_callback() {
   update_option('meaAccessibility_accent_color', '#3abddd');
   update_option('meaAccessibility_buttons_hover_color', '#207f97');
   update_option('meaAccessibility_buttons_color', '#3ABDDD');
+  update_option('meaAccessibility_button_size', 50);
+  update_option('meaAccessibility_button_border_radius', 30);
+  update_option('meaAccessibility_button_margin', 20);
+  update_option('meaAccessibility_button_icon_size', 35);
   update_option('meaAccessibility_header_text', 'Accessibility');
   update_option('meaAccessibility_font_size_Fe', 'true');
   update_option('meaAccessibility_font_size_Fe', '1');
@@ -157,6 +161,10 @@ function meaAccessibility_admin_init() {
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_buttons_hover_color', 'sanitize_hex_color');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_buttons_color', 'sanitize_hex_color');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_copyright_text', 'sanitize_text_field');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_button_size', 'absint');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_button_border_radius', 'absint');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_button_margin', 'absint');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_button_icon_size', 'absint');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_font_size_Fe', 'sanitize_boolean');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_line_height_Fe', 'sanitize_boolean');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_letter_spacing_Fe', 'sanitize_boolean');

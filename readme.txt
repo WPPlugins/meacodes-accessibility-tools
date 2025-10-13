@@ -1,10 +1,10 @@
 === Meacodes Accessibility Tools ===
-Contributors: Meacodes
-Donate link: https://meacodes.com/donate/
+Contributors: Meacodes Development Solutions
+Donate link: https://nowpayments.io/donation/meacodes
 Tags: accessibility, a11y, Section 508, wcag, toolbar
 Requires at least: 4.0
 Tested up to: 6.8
-Stable tag: 1.0.8
+Stable tag: 1.1.0
 Requires PHP: 5.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -129,3 +129,11 @@ We truly appreciate any contribution you can make.
 
 = 1.0.8 =
 * Fix admin css in RTL
+
+= 1.1.0 =
+* Added external accessibility toggle button with customizable size, border radius, and margin
+* Added SVG accessibility icon with size synchronization to button dimensions
+* Enhanced widget display logic
+* Added new admin controls for button customization:
+* Replaced GDPR image with CSS shield icon (🛡️) for better performance
+* Fixed RTL (Right-to-Left) language support issues:

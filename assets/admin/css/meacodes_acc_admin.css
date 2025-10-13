@@ -419,11 +419,95 @@
     border-radius: 12px;
 }
 
+/* Range Slider Styles */
+.meaAccessibility_range_slider {
+    width: 200px;
+    height: 6px;
+    border-radius: 3px;
+    background: rgba(58, 189, 221, 0.2);
+    outline: none;
+    -webkit-appearance: none;
+    appearance: none;
+    margin-right: 15px;
+}
+
+.meaAccessibility_range_slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.meaAccessibility_range_slider::-webkit-slider-thumb:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(58, 189, 221, 0.4);
+}
+
+.meaAccessibility_range_slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.meaAccessibility_range_slider::-moz-range-thumb:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(58, 189, 221, 0.4);
+}
+
+.meaAccessibility_range_value {
+    color: var(--primary-dark);
+    font-weight: 600;
+    font-size: 14px;
+    min-width: 50px;
+    display: inline-block;
+}
+
+/* Number Input Styles */
+.meaAccessibility_number_input {
+    width: 80px;
+    border: 2px solid rgba(58, 189, 221, 0.2);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 14px;
+    margin-right: 10px;
+    transition: all 0.3s ease;
+}
+
+.meaAccessibility_number_input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(58, 189, 221, 0.1);
+    outline: none;
+}
+
+.meaAccessibility_input_suffix {
+    color: var(--primary-dark);
+    font-weight: 500;
+    font-size: 14px;
+}
+
 .meaAccessibility_admin table.form-table {
     width: 100%;
     margin-top: 20px;
     border-collapse: separate;
     border-spacing: 0;
+}
+
+.meaAccessibility_admin table.form-table th {
+    vertical-align: middle;
+    text-align: left;
+    padding: 20px 20px 20px 0;
+    font-weight: 600;
+    color: var(--primary-dark);
 }
 
 .meaAccessibility_admin table.form-table tr {
@@ -439,13 +523,12 @@
     font-weight: 600;
     color: #2c3e50;
     font-size: 16px;
-    vertical-align: top;
     width: 250px;
 }
 
 .meaAccessibility_admin table.form-table td {
     padding: 20px 0;
-    vertical-align: top;
+    vertical-align: middle;
 }
 
 .meaAccessibility_admin h1 {

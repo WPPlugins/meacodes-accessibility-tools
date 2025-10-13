@@ -12,6 +12,10 @@ function meaAccessibility_admin_thm() {
     $accent_color = isset($_POST['meaAccessibility_accent_color']) ? sanitize_hex_color(wp_unslash($_POST['meaAccessibility_accent_color'])) : '';
     $buttons_hover_color = isset($_POST['meaAccessibility_buttons_hover_color']) ? sanitize_hex_color(wp_unslash($_POST['meaAccessibility_buttons_hover_color'])) : '';
     $buttons_color = isset($_POST['meaAccessibility_buttons_color']) ? sanitize_hex_color(wp_unslash($_POST['meaAccessibility_buttons_color'])) : '';
+    $button_size = isset($_POST['meaAccessibility_button_size']) ? absint(wp_unslash($_POST['meaAccessibility_button_size'])) : 50;
+    $button_border_radius = isset($_POST['meaAccessibility_button_border_radius']) ? absint(wp_unslash($_POST['meaAccessibility_button_border_radius'])) : 30;
+    $button_margin = isset($_POST['meaAccessibility_button_margin']) ? absint(wp_unslash($_POST['meaAccessibility_button_margin'])) : 20;
+    $button_icon_size = isset($_POST['meaAccessibility_button_icon_size']) ? absint(wp_unslash($_POST['meaAccessibility_button_icon_size'])) : 35;
     
     update_option('meaAccessibility_selected_position', $selected_position);
     update_option('meaAccessibility_background_color', $background_color);
@@ -20,6 +24,10 @@ function meaAccessibility_admin_thm() {
     update_option('meaAccessibility_accent_color', $accent_color);
     update_option('meaAccessibility_buttons_hover_color', $buttons_hover_color);
     update_option('meaAccessibility_buttons_color', $buttons_color);
+    update_option('meaAccessibility_button_size', $button_size);
+    update_option('meaAccessibility_button_border_radius', $button_border_radius);
+    update_option('meaAccessibility_button_margin', $button_margin);
+    update_option('meaAccessibility_button_icon_size', $button_icon_size);
     wp_safe_redirect(admin_url('admin.php?page=mea-settings-help'));
     exit;
   }
@@ -250,6 +258,34 @@ function meaAccessibility_admin_thm() {
           <div class="meaAccessibility_table-column">
             <table class="form-table meaAccessibility_style-tooltips-fa">
             <tr valign="top">
+              <th scope="row"><?php esc_html_e('Plugin Button Size:', 'meacodes-accessibility-tools'); ?></th>
+              <td>
+                <input type="range" id="meaAccessibility_button_size" name="meaAccessibility_button_size" min="24" max="68" value="<?php echo esc_attr(get_option('meaAccessibility_button_size', 50)); ?>" class="meaAccessibility_range_slider">
+                <span class="meaAccessibility_range_value"><?php echo esc_html(get_option('meaAccessibility_button_size', 50)); ?>px</span>
+              </td>
+            </tr>
+            <tr valign="top">
+              <th scope="row"><?php esc_html_e('Plugin Button Border Radius:', 'meacodes-accessibility-tools'); ?></th>
+              <td>
+                <input type="range" id="meaAccessibility_button_border_radius" name="meaAccessibility_button_border_radius" min="0" max="50" value="<?php echo esc_attr(get_option('meaAccessibility_button_border_radius', 30)); ?>" class="meaAccessibility_range_slider">
+                <span class="meaAccessibility_range_value"><?php echo esc_html(get_option('meaAccessibility_button_border_radius', 30)); ?>%</span>
+              </td>
+            </tr>
+            <tr valign="top">
+              <th scope="row"><?php esc_html_e('Plugin Button Margin:', 'meacodes-accessibility-tools'); ?></th>
+              <td>
+                <input type="number" id="meaAccessibility_button_margin" name="meaAccessibility_button_margin" min="0" max="50" value="<?php echo esc_attr(get_option('meaAccessibility_button_margin', 20)); ?>" class="meaAccessibility_number_input">
+                <span class="meaAccessibility_input_suffix">px</span>
+              </td>
+            </tr>
+            <tr valign="top">
+              <th scope="row"><?php esc_html_e('Plugin Button Icon Size:', 'meacodes-accessibility-tools'); ?></th>
+              <td>
+                <input type="range" id="meaAccessibility_button_icon_size" name="meaAccessibility_button_icon_size" min="16" max="58" value="<?php echo esc_attr(get_option('meaAccessibility_button_icon_size', 35)); ?>" class="meaAccessibility_range_slider">
+                <span class="meaAccessibility_range_value"><?php echo esc_html(get_option('meaAccessibility_button_icon_size', 35)); ?>px</span>
+              </td>
+            </tr>
+            <tr valign="top">
               <th scope="row"><?php esc_html_e('Positionable by User:', 'meacodes-accessibility-tools'); ?></th>
               <td>
                 <label class="meaAccessibility_toggle-switch">
@@ -307,7 +343,7 @@ function meaAccessibility_admin_thm() {
                 </th>
               </tr>
               <tr valign="top">
-                <th scope="row"><?php esc_html_e('Plugin Logo Color: ', 'meacodes-accessibility-tools'); ?></th>
+                <th scope="row"><?php esc_html_e('Plugin button Color: ', 'meacodes-accessibility-tools'); ?></th>
                 <td><input type="color" id="meaAccessibility_plugin_logo_color" name="meaAccessibility_plugin_logo_color" value="<?php echo esc_attr($meaAccessibility_plugin_logo_color_Obj); ?>"></td>
                   <th class="meaAccessibility_tooltip-trigger">
                     <div class="meaAccessibility_tooltip"><?php esc_html_e('Color Scheme for Plugin Logo.', 'meacodes-accessibility-tools'); ?></div>
@@ -356,6 +392,13 @@ function meaAccessibility_admin_thm() {
             tabContents[index].classList.add('meaAccessibility_active');
           });
         });
+      });
+      
+      // Range slider value updates
+      jQuery('.meaAccessibility_range_slider').on('input', function() {
+        var value = jQuery(this).val();
+        var suffix = jQuery(this).attr('name') === 'meaAccessibility_button_border_radius' ? '%' : 'px';
+        jQuery(this).siblings('.meaAccessibility_range_value').text(value + suffix);
       });
     </script>
   </div>
