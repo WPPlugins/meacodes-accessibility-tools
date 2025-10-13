@@ -1,5 +1,5 @@
 === Meacodes Accessibility Tools ===
-Contributors: Meacodes Development Solutions
+Contributors: meacodes
 Donate link: https://nowpayments.io/donation/meacodes
 Tags: accessibility, a11y, Section 508, wcag, toolbar
 Requires at least: 4.0

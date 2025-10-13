@@ -4,7 +4,7 @@ Plugin Name: Meacodes Accessibility Tools
 Plugin URI: https://www.meacodes.com/accessibility
 Description:This is an accessibility tools for people with disabilities to use the web easily.
 Version: 1.1.0
-Author: Meacodes Development Solutions
+Author: meacodes
 Author URI: https://www.meacodes.com
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
