@@ -297,7 +297,7 @@
 
 .meaAccessibility_widget.meaAccessibility_widgetOpen {
     min-height: 59px;
-    max-height: 677px;
+    max-height: max-content;
     display: inline-table;
     width: 320px !important;
     z-index: 99999999999 !important;

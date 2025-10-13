@@ -63,7 +63,7 @@ class Meacodes_Admin_Banner {
             'meacodes-banner-css',
             plugin_dir_url(dirname(__FILE__)) . 'assets/admin/css/meacodes-banner.css',
             array(),
-            meaAccessibility_PLUGIN_VERSION
+            meaAccessibility_get_asset_version()
         );
 
         // Enqueue JavaScript
@@ -71,7 +71,7 @@ class Meacodes_Admin_Banner {
             'meacodes-banner-js',
             plugin_dir_url(dirname(__FILE__)) . 'assets/admin/js/meacodes-banner.js',
             array('jquery'),
-            meaAccessibility_PLUGIN_VERSION,
+            meaAccessibility_get_asset_version(),
             true
         );
 

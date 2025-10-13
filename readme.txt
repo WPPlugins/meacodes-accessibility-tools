@@ -4,7 +4,7 @@ Donate link: https://nowpayments.io/donation/meacodes
 Tags: accessibility, a11y, Section 508, wcag, toolbar
 Requires at least: 4.0
 Tested up to: 6.8
-Stable tag: 1.1.0
+Stable tag: 1.1.2
 Requires PHP: 5.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -54,6 +54,10 @@ You can see demo here: [Meacodes](https://meacodes.com).
 2. Activate the plugin through the 'Plugins' screen in WordPress.
 
 == Frequently Asked Questions ==
+
+= After updating the plugin to version 1.1.*, the plugin button no longer opens the toolbox. What's wrong? =
+
+We updated the button logic in version 1.1.* for better customization. To fix this, simply clear your server and browser cache. It should work after that.
 
 = How can I get support for the plugin? =
 
@@ -134,6 +138,17 @@ We truly appreciate any contribution you can make.
 * Added external accessibility toggle button with customizable size, border radius, and margin
 * Added SVG accessibility icon with size synchronization to button dimensions
 * Enhanced widget display logic
-* Added new admin controls for button customization:
+* Added new admin controls for button customization
 * Replaced GDPR image with CSS shield icon (🛡️) for better performance
-* Fixed RTL (Right-to-Left) language support issues:
+* Fixed RTL (Right-to-Left) language support issues
+
+= 1.1.1 = 
+* Contributors issue fixed.
+
+= 1.1.2 =
+* fix a UI bug.
+* Improved cache busting mechanism for better asset loading
+* Fixed JavaScript and CSS versioning to prevent browser cache issues
+* Added development mode cache busting with timestamp for testing
+* Updated all asset enqueuing to use proper version numbers
+* Enhanced user experience by eliminating need for manual cache clearing
