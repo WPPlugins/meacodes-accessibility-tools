@@ -4,7 +4,7 @@ Donate link: https://nowpayments.io/donation/meacodes
 Tags: accessibility, a11y, Section 508, wcag, toolbar
 Requires at least: 4.0
 Tested up to: 6.8
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 Requires PHP: 5.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -152,3 +152,7 @@ We truly appreciate any contribution you can make.
 * Added development mode cache busting with timestamp for testing
 * Updated all asset enqueuing to use proper version numbers
 * Enhanced user experience by eliminating need for manual cache clearing
+
+= 1.1.3 =
+* fix /language folder missing and update some local translation po/mo files
+* add notification aboute clearing browser cache Requires

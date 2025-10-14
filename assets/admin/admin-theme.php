@@ -68,6 +68,17 @@ function meaAccessibility_admin_thm() {
         </a>
       </div>
     </div>
+    
+    <!-- Attention Banner (Cache notice) -->
+    <div class="meaAccessibility_attention_banner" role="status" aria-live="polite">
+      <div class="meaAccessibility_attention_content">
+        <span class="meaAccessibility_attention_icon">⚠️</span>
+        <span class="meaAccessibility_attention_text">
+          <strong><?php esc_html_e('Attention', 'meacodes-accessibility-tools'); ?></strong>
+          <?php esc_html_e('We updated the plugin button logic to enable more customization. If after updating it does not work on your site, this is likely a cache issue. Please clear your server and browser cache, then refresh the page.', 'meacodes-accessibility-tools'); ?>
+        </span>
+      </div>
+    </div>
     <div class="meaAccessibility_tab-content">
       <!-- Tab 1 - General -->
       <form method="post" action="options.php">
