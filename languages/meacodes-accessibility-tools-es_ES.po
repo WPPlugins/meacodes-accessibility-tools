@@ -1,856 +1,819 @@
+# Copyright (C) 2025 Meacodes Development Solutions
+# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Meacodes Accessibility Plugin\n"
-"POT-Creation-Date: 2024-06-07 06:53-0700\n"
-"PO-Revision-Date: 2025-10-14 13:03+0330\n"
+"Project-Id-Version: Meacodes Accessibility Tools 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/trunk\n"
+"POT-Creation-Date: 2025-10-18T19:27:39+00:00\n"
+"PO-Revision-Date: 2025-10-18 22:46+0330\n"
 "Last-Translator: \n"
-"Language-Team: \n"
-"Language: es_ES\n"
+"Language-Team: meacodes <info@meacodes.com>\n"
+"Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.7\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
-"X-Poedit-WPHeader: meacodes-accessibility-plugin.php\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: "
-"__;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-SearchPathExcluded-0: *.js\n"
-
-#: assets/Themes/Default_blue/theme.php:3 assets/Themes/Default_blue/theme.php:13
-#: assets/admin/admin-theme.php:67
-msgid "Accessibility"
-msgstr "Accesibilidad"
-
-#: assets/Themes/Default_blue/theme.php:9
-msgid "Drag and move the accessibility box"
-msgstr "Drague y mueva la casilla de accesibilidad"
-
-#: assets/Themes/Default_blue/theme.php:11
-msgid "Open/Close Accessibility Options"
-msgstr "Abrir/Cerrar Opciones de Accesibilidad"
-
-#: assets/Themes/Default_blue/theme.php:16
-msgid "Click to read GDPR Notice"
-msgstr "Haga clic para leer el Aviso de RGPD"
-
-#: assets/Themes/Default_blue/theme.php:23
-msgid "Font Size"
-msgstr "Tamaño de fuente"
-
-#: assets/Themes/Default_blue/theme.php:28
-msgid "‌Normal"
-msgstr "Normal"
-
-#: assets/Themes/Default_blue/theme.php:40
-msgid "Line Height"
-msgstr "Altura de línea"
-
-#: assets/Themes/Default_blue/theme.php:43 assets/Themes/Default_blue/theme.php:56
-msgid "Normal"
-msgstr "Normal"
-
-#: assets/Themes/Default_blue/theme.php:53
-msgid "Letter Spacing"
-msgstr "Espaciado entre letras"
-
-#: assets/Themes/Default_blue/theme.php:68
-msgid "Dyslexia Mask"
-msgstr "Máscara para la dislexia"
-
-#: assets/Themes/Default_blue/theme.php:76
-msgid "Grayscale Page"
-msgstr "Página en escala de grises"
-
-#: assets/Themes/Default_blue/theme.php:84
-msgid "Contrast"
-msgstr "Contraste"
-
-#: assets/Themes/Default_blue/theme.php:92
-msgid "Negative"
-msgstr "Negativo"
-
-#: assets/Themes/Default_blue/theme.php:100
-msgid "Underlined Links"
-msgstr "Enlaces subrayados"
-
-#: assets/Themes/Default_blue/theme.php:108
-msgid "Highlight Links"
-msgstr "Resaltar enlaces"
-
-#: assets/Themes/Default_blue/theme.php:116
-msgid "Grayscale Images"
-msgstr "Imágenes en escala de grises"
-
-#: assets/Themes/Default_blue/theme.php:124
-msgid "Black and white"
-msgstr "Blanco y negro"
-
-#: assets/Themes/Default_blue/theme.php:130
-msgid "Developed by "
-msgstr "Desarrollado por "
-
-#: assets/Themes/Default_blue/theme.php:132
-msgid "Reset"
-msgstr "Restablecer"
-
-#: assets/Themes/Default_blue/theme.php:133
-msgid "Close"
-msgstr "Cerrar"
-
-#: assets/Themes/Default_blue/theme.php:138
-msgid "GDPR Notice:"
-msgstr "Aviso de RGPD:"
-
-#: assets/Themes/Default_blue/theme.php:139
-msgid ""
-"This plugin uses cookies to enhance your experience and provide personalized "
-"accessibility settings. These cookies are stored in your browser and allow us to "
-"remember your preferences for font size, color schemes, and other accessibility "
-"features. By using this plugin, you consent to the use of cookies for these purposes. "
-"You can delete or block cookies in your browser settings at any time. Please note that "
-"doing so may affect your experience on the site."
-msgstr ""
-"Este plugin utiliza cookies para mejorar su experiencia y ofrecer ajustes personalizados "
-"de accesibilidad. Estas cookies se almacenan en su navegador y nos permiten recordar sus "
-"preferencias de tamaño de fuente, esquemas de color y otras funciones de accesibilidad. "
-"Al utilizar este plugin, usted da su consentimiento para el uso de cookies para estos "
-"fines. Puede eliminar o bloquear las cookies en la configuración de su navegador en "
-"cualquier momento. Tenga en cuenta que hacerlo podría afectar su experiencia en el sitio."
-
-#: assets/admin/admin-theme.php:31
-msgid "jQuery is not loaded!"
-msgstr "¡jQuery no está cargado!"
-
-#: assets/admin/admin-theme.php:37
-msgid "General"
-msgstr "General"
-
-#: assets/admin/admin-theme.php:38 assets/admin/admin-theme.php:122
-msgid "Features"
-msgstr "Características"
-
-#: assets/admin/admin-theme.php:39
-msgid "Style"
-msgstr "Estilo"
-
-#: assets/admin/admin-theme.php:40
-msgid "Documentation"
-msgstr "Documentación"
-
-#: assets/admin/admin-theme.php:41
-msgid "Support"
-msgstr "Soporte"
-
-#: assets/admin/admin-theme.php:42
-msgid "Donation"
-msgstr "Donación"
-
-#: assets/admin/admin-theme.php:43
-msgid "changelog"
-msgstr "registro de cambios"
-
-#: assets/admin/admin-theme.php:49
-msgid "General Settings"
-msgstr "Ajustes Generales"
-
-#: assets/admin/admin-theme.php:56
-msgid "Enable or Disable Meacodes Accessibility Tools:"
-msgstr "Habilitar o Deshabilitar las Herramientas de Accesibilidad Meacodes:"
-
-#: assets/admin/admin-theme.php:65
-msgid "Plugin Name:"
-msgstr "Nombre del plugin:"
-
-#: assets/admin/admin-theme.php:69
-msgid ""
-"This means that the plugin name is a default and automatic translation of the word "
-"Accessibility."
-msgstr ""
-"Esto significa que el nombre del plugin es una traducción predeterminada y automática de "
-"la palabra \"Accesibilidad\"."
-
-#: assets/admin/admin-theme.php:72
-msgid ""
-"This name will be displayed opposite the plugin icon in the header section when the "
-"accessibility plugin is opened by the user on your website."
-msgstr ""
-"Este nombre se mostrará al lado del icono del plugin en la sección del encabezado cuando "
-"el usuario abra el plugin de accesibilidad en su sitio web."
-
-#: assets/admin/admin-theme.php:74
-msgid ""
-"If you do not want any text to be displayed in that section, Clear default name and save "
-"changes."
-msgstr ""
-"Si no desea que se muestre ningún texto en esa sección, elimine el nombre predeterminado "
-"y guarde los cambios."
-
-#: assets/admin/admin-theme.php:75
-msgid ""
-"If your site is multilingual (using Polylang), keep in mind that if you change this "
-"name, the name you choose will be displayed without translation and fixed in all "
-"languages unless you rebuild the plugins language file with Polylang and enter the "
-"translation of the chosen name. Also, if you want the chosen name to revert to the "
-"default name and be displayed translated in any language, reset settings once."
-msgstr ""
-"Si su sitio web es multilingüe (usando Polylang), tenga en cuenta que si cambia este "
-"nombre, el nombre que elija se mostrará sin traducción y se fijará en todos los idiomas "
-"a menos que vuelva a generar el archivo de idioma del complemento con Polylang e ingrese "
-"la traducción del nombre elegido. Además, si desea que el nombre elegido vuelva al "
-"nombre predeterminado y se muestre traducido en cualquier idioma, restablezca la "
-"configuración una vez."
-
-#: assets/admin/admin-theme.php:81
-msgid "Enable or Disable GDPR Notice:"
-msgstr "Habilitar o Deshabilitar Aviso RGPD:"
-
-#: assets/admin/admin-theme.php:90
-msgid "Developed by label:"
-msgstr "Desarrollado por etiqueta:"
-
-#: assets/admin/admin-theme.php:93
-msgid "Enable \"Developed by\" label"
-msgstr "Habilitar \"Desarrollado por\" etiqueta"
-
-#: assets/admin/admin-theme.php:94
-msgid ""
-"Please turn the Developed by label on to support us and help the project move forward. "
-msgstr ""
-"Activa la etiqueta Desarrollado por para apoyarnos y ayudar al proyecto a seguir "
-"adelante. "
-
-#: assets/admin/admin-theme.php:95
-msgid "You can also buy us a coffee on the"
-msgstr "También puedes invitarnos a un café en"
-
-#: assets/admin/admin-theme.php:95
-msgid "Donation page."
-msgstr "Página de donación."
-
-#: assets/admin/admin-theme.php:96
-msgid "Thanks for your supports. "
-msgstr "Gracias por su apoyo. "
-
-#: assets/admin/admin-theme.php:123
-msgid ""
-"The Accessibility plugin provides a set of tools and features to create an easier and "
-"more inclusive user experience for users with various needs. You can enable or disable "
-"each of these features individually."
-msgstr ""
-"El plugin de accesibilidad proporciona un conjunto de herramientas y funciones para "
-"crear una experiencia de usuario más fácil e inclusiva para personas con diversas "
-"necesidades. Puede habilitar o deshabilitar cada una de estas funciones individualmente."
-
-#: assets/admin/admin-theme.php:124
-msgid ""
-"To find out which plugin features are used to solve which accessibility issues for your "
-"site, you can refer to the "
-msgstr ""
-"Para saber qué funciones del plugin se utilizan para resolver problemas específicos de "
-"accesibilidad en su sitio, puede consultar el "
-
-#: assets/admin/admin-theme.php:124 assets/admin/admin-theme.php:232
-msgid "Documentation."
-msgstr "Documentación."
-
-#: assets/admin/admin-theme.php:128
-msgid "Font Size Feature:"
-msgstr "Función de tamaño de fuente:"
-
-#: assets/admin/admin-theme.php:137
-msgid "Line Height Feature:"
-msgstr "Función de altura de línea:"
-
-#: assets/admin/admin-theme.php:146
-msgid "Letter Spacing Feature:"
-msgstr "Función de espaciado entre letras:"
-
-#: assets/admin/admin-theme.php:155
-msgid "Dyslexia Mask Feature:"
-msgstr "Función de la máscara de dislexia:"
-
-#: assets/admin/admin-theme.php:164
-msgid "Grayscale Page Feature:"
-msgstr "Función de página en escala de grises:"
-
-#: assets/admin/admin-theme.php:173
-msgid "Contrast Feature:"
-msgstr "Función de contraste:"
-
-#: assets/admin/admin-theme.php:182
-msgid "Negative Feature:"
-msgstr "Función negativa:"
-
-#: assets/admin/admin-theme.php:191
-msgid "Underlined Links Feature:"
-msgstr "Función de enlaces subrayados:"
-
-#: assets/admin/admin-theme.php:200
-msgid "Highlight Links Feature:"
-msgstr "Función de enlaces destacados:"
-
-#: assets/admin/admin-theme.php:209
-msgid "Grayscale Images Feature:"
-msgstr "Función de imágenes en escala de grises:"
-
-#: assets/admin/admin-theme.php:218
-msgid "Black and white Feature:"
-msgstr "Función en blanco y negro:"
-
-#: assets/admin/admin-theme.php:231
-msgid "Style Settings"
-msgstr "Configuración de estilo"
-
-#: assets/admin/admin-theme.php:232
-msgid ""
-"Customize the plugins appearance to match your taste and needs using the style settings. "
-"For more information on each appearance variable, refer to the"
-msgstr ""
-"Personalice la apariencia de los Plugin para que coincida con sus gustos y necesidades "
-"utilizando la configuración de estilo. Para obtener más información sobre cada variable "
-"de apariencia, consulte la"
-
-#: assets/admin/admin-theme.php:236
-msgid "Positionable by User:"
-msgstr "Posicionable por el usuario:"
-
-#: assets/admin/admin-theme.php:244
-msgid ""
-"Enabling this option allows users to freely move the accessibility plugin around the "
-"page on desktop devices. Please note that this feature is not available on mobile "
-"devices."
-msgstr ""
-"Al habilitar esta opción, los usuarios podrán mover libremente el plugin de "
-"accesibilidad por la página en dispositivos de escritorio. Ten en cuenta que esta "
-"función no está disponible en dispositivos móviles."
-
-#: assets/admin/admin-theme.php:248
-msgid "Plugin Position:"
-msgstr "Posición del Plugin:"
-
-#: assets/admin/admin-theme.php:253
-msgid "Bottom Left Corner"
-msgstr "Esquina inferior izquierda"
-
-#: assets/admin/admin-theme.php:254
-msgid "Bottom Right Corner"
-msgstr "Esquina inferior derecha"
-
-#: assets/admin/admin-theme.php:255
-msgid "Top Left Corner"
-msgstr "Esquina superior izquierda"
-
-#: assets/admin/admin-theme.php:256
-msgid "Top Right Corner"
-msgstr "Esquina superior derecha"
-
-#: assets/admin/admin-theme.php:272
-msgid "Background Color: "
-msgstr "Color de fondo: "
-
-#: assets/admin/admin-theme.php:275
-msgid "Background color of plugin and logo border."
-msgstr "Color de fondo del plugin y borde del logo."
-
-#: assets/admin/admin-theme.php:279
-msgid "Labels Color: "
-msgstr "Etiquetas Color: "
-
-#: assets/admin/admin-theme.php:282
-msgid "Color of the labels or name of each feature and Plugin name to."
-msgstr "Color de las etiquetas o nombre de cada función y nombre del plugin a."
-
-#: assets/admin/admin-theme.php:286
-msgid "Divider Line Color: "
-msgstr "Color de la Línea Divisoria: "
-
-#: assets/admin/admin-theme.php:289
-msgid "Color of plugin header & features section divider."
-msgstr "Color del encabezado del plugin y divisor de la sección de funciones."
-
-#: assets/admin/admin-theme.php:293
-msgid "Plugin Logo Color: "
-msgstr "Color del logotipo del plugin: "
-
-#: assets/admin/admin-theme.php:296
-msgid "Color Scheme for Plugin Logo."
-msgstr "Esquema de colores para el logo del plugin."
-
-#: assets/admin/admin-theme.php:300
-msgid "Accent Color: "
-msgstr "Color de acento: "
-
-#: assets/admin/admin-theme.php:304
-msgid "Color scheme for:"
-msgstr "Esquema de color para:"
-
-#: assets/admin/admin-theme.php:306
-msgid "Active features and their toggle buttons on hover."
-msgstr ""
-"Características activas y sus botones de alternancia al pasar el cursor.Funciones "
-"activas y sus botones de activación/desactivación al pasar el cursor."
-
-#: assets/admin/admin-theme.php:307
-msgid "Dyslexia reading mask bars"
-msgstr "Barras superiores e inferiores"
-
-#: assets/admin/admin-theme.php:313
-msgid "‌Buttons Color (Reset/Close):"
-msgstr "Color de Botones (Reiniciar/Cerrar):"
-
-#: assets/admin/admin-theme.php:317
-msgid "Buttons Hover Color (Reset/Close): "
-msgstr "Color al pasar el mouse sobre los botones (Reiniciar/Cerrar): "
-
-#: assets/admin/admin-theme.php:325
-msgid "Reset settings"
-msgstr "Restablecer configuración"
-
-#: assets/admin/admin-theme.php:345
-msgid "Accessibility Tools Version: "
-msgstr "Versión de las herramientas de accesibilidad: "
-
-#: assets/admin/admin-theme.php:347
-msgid "Developed by"
-msgstr "Desarrollado por"
-
-#. Plugin Name of the plugin/theme
-#: meacodes-accessibility-tools.php:76
+"X-Generator: Poedit 3.8\n"
+"X-Domain: meacodes-accessibility-tools\n"
+
+#. Plugin Name of the plugin
+#: meacodes-accessibility-tools.php meacodes-accessibility-tools.php:81
 msgid "Meacodes Accessibility Tools"
 msgstr "Herramientas de Accesibilidad Meacodes"
 
-#: meacodes-accessibility-tools.php:77
-msgid "Mea Accessibility"
-msgstr "Accesibilidad Mea"
-
-#: meacodes-accessibility-tools.php:86 meacodes-accessibility-tools.php:87
-msgid "Settings"
-msgstr "Configuración"
-
-#. Plugin URI of the plugin/theme
+#. Plugin URI of the plugin
+#: meacodes-accessibility-tools.php
 msgid "https://www.meacodes.com/accessibility"
 msgstr "https://www.meacodes.com/accessibility"
 
-#. Description of the plugin/theme
-msgid "This is an accessibility tools for people with disabilities to use the web easily."
+#. Description of the plugin
+#: meacodes-accessibility-tools.php
+msgid ""
+"This is an accessibility tools for people with disabilities to use the web "
+"easily."
 msgstr ""
-"Este es un plugin de accesibilidad para que las personas con discapacidad puedan usar la "
-"web fácilmente."
+"Estas son herramientas de accesibilidad para personas con discapacidades "
+"para usar la web fácilmente."
 
-#. Author of the plugin/theme
-msgid "Meacodes"
-msgstr "Meacodes"
+#. Author of the plugin
+#: meacodes-accessibility-tools.php assets/admin/admin-theme.php:797
+msgid "Meacodes Development Solutions"
+msgstr "Meacodes Development Solutions"
 
-#. Author URI of the plugin/theme
+#. Author URI of the plugin
+#: meacodes-accessibility-tools.php
 msgid "https://www.meacodes.com"
 msgstr "https://www.meacodes.com"
 
-msgid "Advanced Analytics & Accessibility Insights"
-msgstr "Analíticas Avanzadas y Perspectivas de Accesibilidad"
-
-
-msgid "Auto Translate – Seamless Multilingual Experience"
-msgstr "Traducción Automática – Experiencia Multilingüe Perfecta"
-
-msgid "Banner dismissed successfully"
-msgstr "Banner descartado exitosamente"
-
-msgid "Close banner"
-msgstr "Cerrar banner"
-
-msgid "Complete Accessibility Issue Summary for Your Website"
-msgstr "Resumen Completo de Problemas de Accesibilidad para Tu Sitio Web"
-
-msgid "Comprehensive WCAG 2.1 Issue Detection & Solutions"
-msgstr "Detección y Soluciones Integrales de Problemas WCAG 2.1"
-
-msgid "Effortless Dark & Light Mode Customization"
-msgstr "Personalización de Modo Oscuro y Claro Sin Esfuerzo"
-
-msgid "Endless Customization"
-msgstr "Personalización Infinita"
-
-msgid "Flexible Fonts — Google & Custom Options"
-msgstr "Fuentes Flexibles — Opciones de Google y Personalizadas"
-
-msgid "Fully Customizable Appearance & Theme Control"
-msgstr "Apariencia Completamente Personalizable y Control de Tema"
-
-msgid "Insufficient permissions"
-msgstr "Permisos insuficientes"
-
-
-
-msgid "Meacodes Development Solutions"
-msgstr "Soluciones de Desarrollo Meacodes"
-
-msgid "Meacodes Pro Badge"
-msgstr "Insignia Meacodes Pro"
-
-msgid "Modern Mobile First Responsive Design"
-msgstr "Diseño Responsivo Moderno Mobile First"
-
-msgid "Page Structure Overview"
-msgstr "Resumen de Estructura de Página"
-
-msgid "Personalized Accessibility Profiles for Every User"
-msgstr "Perfiles de Accesibilidad Personalizados para Cada Usuario"
-
-msgid "Plugin Button Border Radius:"
-msgstr "Radio del Borde del Botón del Plugin:"
-
-msgid "Plugin Button Icon Size:"
-msgstr "Tamaño del Icono del Botón del Plugin:"
-
-msgid "Plugin Button Margin:"
-msgstr "Margen del Botón del Plugin:"
-
-msgid "Plugin Button Size:"
-msgstr "Tamaño del Botón del Plugin:"
-
-msgid "Plugin button Color: "
-msgstr "Color del Botón del Plugin: "
-
-msgid "Professional Keyboard Navigation"
-msgstr "Navegación Profesional por Teclado"
-
-msgid "Real-Time Website Performance Analysis"
-msgstr "Análisis de Rendimiento del Sitio Web en Tiempo Real"
-
-msgid "Security check failed"
-msgstr "Verificación de seguridad falló"
-
-msgid "Smart Screen Reader Integration"
-msgstr "Integración Inteligente de Lector de Pantalla"
-
-msgid "Smart Site Search Engine"
-msgstr "Motor de Búsqueda Inteligente del Sitio"
-
-msgid "The upcoming version introduces advanced features like:"
-msgstr "La próxima versión introduce características avanzadas como:"
-
-msgid "WordPress Performance & Security Score"
-msgstr "Puntuación de Rendimiento y Seguridad de WordPress"
-
-msgid "🎉 Congratulations!"
-msgstr "🎉 ¡Felicidades!"
-
-msgid "👉 Join Campaign at Meacodes.com"
-msgstr "👉 Únete a la Campaña en Meacodes.com"
-
-#~ msgid "help section."
-#~ msgstr "sección de ayuda."
-
-#~ msgid "Meacodes Accessibility Tools Help"
-#~ msgstr "Ayuda para las herramientas de accesibilidad de Meacodes"
-
-#~ msgid "Introduction"
-#~ msgstr "Introducción"
-
-#~ msgid ""
-#~ "Welcome to the Meacodes Accessibility Tools! Elevate the accessibility of your "
-#~ "WordPress site effortlessly with a range of features designed for an inclusive online "
-#~ "experience."
-#~ msgstr ""
-#~ "¡Bienvenido a las Herramientas de Accesibilidad Meacodes! Mejore la accesibilidad de "
-#~ "su sitio de WordPress sin esfuerzo con una gama de funciones diseñadas para una "
-#~ "experiencia en línea inclusiva."
-
-#~ msgid "Discover the powerful accessibility features that come with this plugin:"
-#~ msgstr "Descubre las potentes funciones de accesibilidad que vienen con este plugin:"
-
-#~ msgid "Font Customization"
-#~ msgstr "Personalización de fuentes"
-
-#~ msgid "Modify the size of text for improved readability."
-#~ msgstr "Aumente el tamaño del texto para facilitar la lectura."
-
-#~ msgid "Set the spacing between lines for enhanced legibility."
-#~ msgstr "Aumente el espacio entre líneas para mejorar la legibilidad."
-
-#~ msgid "Customize letter spacing for optimal text clarity."
-#~ msgstr "Personaliza el espacio entre letras para una claridad de texto óptima."
-
-#~ msgid "Dyslexia-Friendly Options"
-#~ msgstr "Funciones Amigables para la Dislexia"
-
-#~ msgid "Apply a mask to minimize visual distractions."
-#~ msgstr "Utilice una superposición para minimizar las distracciones visuales."
-
-#~ msgid "Visual Adjustments"
-#~ msgstr "Ajustes Visuales"
-
-#~ msgid "Convert the page to grayscale for a simplified look."
-#~ msgstr "Convierta la página a escala de grises para una apariencia simplificada."
-
-#~ msgid "Increase the contrast for better visibility."
-#~ msgstr "Aumente el contraste para una mejor visibilidad."
-
-#~ msgid "Invert colors for a unique viewing experience."
-#~ msgstr "Invierta los colores para una experiencia visual única."
-
-#~ msgid "Link Styling"
-#~ msgstr "Estilo de enlaces"
-
-#~ msgid "Add underlines to links for clarity."
-#~ msgstr "Agregue subrayados a los enlaces para mayor claridad."
-
-#~ msgid "Emphasize links to draw attention."
-#~ msgstr "Dar formato a los enlaces para que sean más visibles."
-
-#~ msgid "Image Presentation"
-#~ msgstr "Presentación de imágenes"
-
-#~ msgid "Convert images to grayscale."
-#~ msgstr "Convertir imágenes a escala de grises."
-
-#~ msgid "Black and White Page"
-#~ msgstr "Página en blanco y negro"
-
-#~ msgid "Transform the entire page to black and white."
-#~ msgstr "Convierta toda la página a blanco y negro."
-
-#~ msgid "Enhance the reading experience for users with dyslexia:"
-#~ msgstr "Mejorar la experiencia de lectura para personas con dislexia:"
-
-#~ msgid "How to Use"
-#~ msgstr "Cómo usar"
-
-#~ msgid ""
-#~ "Unlock the full potential of the Accessibility Plugin in just a few simple steps:"
-#~ msgstr ""
-#~ "Libera todo el potencial del Plugin de Accesibilidad en solo unos pocos pasos "
-#~ "sencillos:"
-
-#~ msgid "Navigate to the "
-#~ msgstr "Dirígete al menú "
-
-#~ msgid "menu in your WordPress dashboard."
-#~ msgstr "en tu panel de WordPress."
-
-#~ msgid "Click on"
-#~ msgstr "Haga clic en"
-
-#~ msgid "to access the settings page."
-#~ msgstr "para acceder a la página de configuración."
-
-#~ msgid "Explore each feature and customize settings according to your preferences."
-#~ msgstr "Explora cada función y personaliza la configuración según tus preferencias."
-
-#~ msgid "And click on "
-#~ msgstr "Y haga clic en "
-
-#~ msgid "Save Changes."
-#~ msgstr "Guardar cambios."
-
-#~ msgid "Need Further Assistance?"
-#~ msgstr "¿Necesita asistencia adicional?"
-
-#~ msgid ""
-#~ "A blue question mark icon ( ? ) is placed next to the settings sections that need "
-#~ "further clarification. By hovering your mouse over it, more detailed instructions "
-#~ "will be displayed to help you understand the settings better."
-#~ msgstr ""
-#~ "Un icono azul con un signo de interrogación ( ? ) se encuentra junto a las secciones "
-#~ "de configuración que necesitan mayor aclaración. Al colocar el cursor sobre él, se "
-#~ "mostrarán instrucciones más detalladas para ayudarle a comprender mejor la "
-#~ "configuración."
-
-#~ msgid "Translation Notice"
-#~ msgstr "Aviso de traducción"
-
-#~ msgid ""
-#~ "We strive to provide accurate translations for our plugin in multiple languages. "
-#~ "However, due to the automated nature of the translation process, there may be "
-#~ "instances of inaccuracies or errors in certain translations."
-#~ msgstr ""
-#~ "Nos esforzamos por ofrecer traducciones precisas de nuestro plugin en varios idiomas. "
-#~ "Sin embargo, debido a la naturaleza automatizada del proceso de traducción, es "
-#~ "posible que haya inexactitudes o errores en algunas traducciones."
-
-#~ msgid ""
-#~ "Your feedback and contributions play a crucial role in improving translation quality "
-#~ "and ensuring a better user experience for everyone. If you encounter any incorrect "
-#~ "translations or have suggestions for improvement, we encourage you to get involved:"
-#~ msgstr ""
-#~ "Sus comentarios y contribuciones son fundamentales para mejorar la calidad de la "
-#~ "traducción y garantizar una mejor experiencia de usuario para todos. Si encuentra "
-#~ "alguna traducción incorrecta o tiene sugerencias de mejora, lo animamos a participar:"
-
-#~ msgid "Report any translation issues or inaccuracies you encounter."
-#~ msgstr "Informe cualquier problema de traducción o inexactitud que encuentre."
-
-#~ msgid ""
-#~ "Contribute your own translations or corrections to help enhance the overall quality."
-#~ msgstr ""
-#~ "Contribuya con sus propias traducciones o correcciones para ayudar a mejorar la "
-#~ "calidad general."
-
-#~ msgid ""
-#~ "Your participation not only benefits you but also the entire community of users who "
-#~ "speak the same language."
-#~ msgstr ""
-#~ "Tu participación no solo te beneficia a ti, sino también a toda la comunidad de "
-#~ "usuarios que hablan el mismo idioma."
-
-#~ msgid ""
-#~ "Thank you for helping us improve! You can send your .po files to us by use this email:"
-#~ msgstr ""
-#~ "¡Gracias por ayudarnos a mejorar! Puede enviarnos sus archivos .po a través de este "
-#~ "correo electrónico:"
-
-#~ msgid "With your support, we can make the online world more inclusive for everyone."
-#~ msgstr ""
-#~ "Gracias a tu apoyo, podemos hacer del mundo en línea un lugar más inclusivo para "
-#~ "todos."
-
-#~ msgid ""
-#~ "The Accessibility Plugin aims to create an easier and more inclusive online "
-#~ "experience for everyone, especially users with disabilities. This plugin is available "
-#~ "for free to everyone so that no one is deprived of its benefits."
-#~ msgstr ""
-#~ "El Plugin de Accesibilidad tiene como objetivo crear una experiencia en línea más "
-#~ "fácil e inclusiva para todos, especialmente para los usuarios con discapacidades. "
-#~ "Este plugin está disponible de forma gratuita para todos para que nadie se vea "
-#~ "privado de sus beneficios."
-
-#~ msgid "By donating, you can help us:"
-#~ msgstr "Con su donación, usted puede ayudarnos:"
-
-#~ msgid "Improve and develop the plugin: "
-#~ msgstr "Mejora y desarrollo del plugin: "
-
-#~ msgid ""
-#~ "With your donations, we can add new features to the plugin and improve its performance"
-#~ msgstr ""
-#~ "Con tus donaciones, podemos agregar nuevas funciones al plugin y mejorar su "
-#~ "rendimiento"
-
-#~ msgid "Support and troubleshooting: "
-#~ msgstr "Soporte y resolución de problemas: "
-
-#~ msgid ""
-#~ "With your support, we can continuously help users solve their problems and fix any "
-#~ "bugs in the plugin"
-#~ msgstr ""
-#~ "Con tu ayuda, podemos ayudar continuamente a los usuarios a resolver sus problemas y "
-#~ "corregir cualquier error en el plugin"
-
-#~ msgid "Awareness and education: "
-#~ msgstr "Concientización y educación: "
-
-#~ msgid ""
-#~ "With your donations, we can raise awareness about web accessibility and provide the "
-#~ "necessary training"
-#~ msgstr ""
-#~ "Gracias a tus donaciones, podemos fomentar la conciencia sobre la accesibilidad web y "
-#~ "brindar la capacitación necesaria"
-
-#~ msgid "Any amount, no matter how small, can help us along the way."
-#~ msgstr ""
-#~ "Cualquier cantidad, sin importar lo pequeña que sea, nos puede ayudar en el camino."
-
-#~ msgid "donate us via Trust Wallet"
-#~ msgstr "haz una donación a través de Trust Wallet"
-
-#~ msgid "Your supports in Bitcoin is highly appreciated "
-#~ msgstr "Su apoyo en Bitcoin es muy apreciado "
-
-#~ msgid "Contribute using USDT for a seamless donation process "
-#~ msgstr "Contribuye usando USDT para un proceso de donación sencillo "
-
-#~ msgid ""
-#~ "Your generosity in USDC is valuable to us. Thank you for supporting web "
-#~ "accessibility! "
-#~ msgstr ""
-#~ "Su generosidad en USDC es muy valiosa para nosotros. ¡Gracias por apoyar la "
-#~ "accesibilidad web! "
-
-#~ msgid "donate us with Stripe"
-#~ msgstr "haz una donación a través de Stripe"
-
-#~ msgid "Support us securely through Stripe. Every contribution makes a positive impact! "
-#~ msgstr ""
-#~ "Apóyanos de forma segura a través de Stripe. ¡Cada contribución tiene un impacto "
-#~ "positivo! "
-
-#~ msgid "Help"
-#~ msgstr "Ayuda"
-
-#~ msgid ""
-#~ "If you encounter any issues or have questions, our support team is here to help. "
-#~ "Reach out at:"
-#~ msgstr ""
-#~ "Si tiene algún problema o pregunta, nuestro equipo de soporte está aquí para "
-#~ "ayudarlo. Contáctenos en:"
-
-#~ msgid "Customer support service via live chat on meacodes website."
-#~ msgstr ""
-#~ "Servicio de atención al cliente a través del chat en vivo en el sitio web de meacodes."
-
-#~ msgid "Movable Plugin:"
-#~ msgstr "Plugin Posicionable:"
-
-#~ msgid "Open/Close Plugin"
-#~ msgstr "Plugin Abrir/Cerrar"
-
-#~ msgid "Powered by "
-#~ msgstr "Desarrollado por "
-
-#~ msgid "Powered by"
-#~ msgstr "Desarrollado por"
-
+#: assets/admin/admin-theme.php:91
+msgid "jQuery is not loaded!"
+msgstr "¡jQuery no está cargado!"
+
+#: assets/admin/admin-theme.php:97
+msgid "General"
+msgstr "General"
+
+#: assets/admin/admin-theme.php:98 assets/admin/admin-theme.php:365
+msgid "Features"
+msgstr "Características"
+
+#: assets/admin/admin-theme.php:99
+msgid "Style"
+msgstr "Estilo"
+
+#: assets/admin/admin-theme.php:100
+msgid "Scan"
+msgstr "Escanear"
+
+#: assets/admin/admin-theme.php:108
 msgid "Attention"
 msgstr "Atención"
 
-msgid "We updated the plugin button logic to enable more customization. If after updating it does not work on your site, this is likely a cache issue. Please clear your server and browser cache, then refresh the page."
-msgstr "Actualizamos la lógica del botón del plugin para permitir más personalización. Si después de actualizar no funciona en tu sitio, esto es probablemente un problema de caché. Por favor, borra la caché de tu servidor y navegador, luego actualiza la página."
+#: assets/admin/admin-theme.php:109
+msgid ""
+"We updated the plugin button logic to enable more customization. If after "
+"updating it does not work on your site, this is likely a cache issue. Please "
+"clear your server and browser cache, then refresh the page."
+msgstr ""
+"Hemos actualizado la lógica del botón del plugin para permitir más "
+"personalización. Si después de actualizar no funciona en tu sitio, esto "
+"probablemente es un problema de caché. Por favor borra la caché de tu "
+"servidor y navegador, luego actualiza la página."
 
-msgid "💎 Register your website now in our Airdrop Campaign to claim your exclusive rewards and upcoming discounts!"
-msgstr "💎 ¡Registra tu sitio web ahora en nuestra Campaña Airdrop para reclamar tus recompensas exclusivas y descuentos próximos!"
+#: assets/admin/admin-theme.php:111
+msgid "Close notice"
+msgstr "Cerrar aviso"
 
-msgid "Because you're using the %s plugin, you've earned an exclusive badge for a 3-month Pro Version 2 subscription — launching soon!"
-msgstr "¡Porque estás usando el plugin de Herramientas de Accesibilidad Meacodes, has ganado una insignia exclusiva para una suscripción Pro Version 2 de 3 meses — ¡próximamente!"
+#: assets/admin/admin-theme.php:120
+msgid "General Settings"
+msgstr "Configuración General"
 
-msgid "You've been recognized as an Early Supporter of Meacodes Accessibility Tools — a special thank-you to everyone helping us build a more accessible web 🌍"
-msgstr "Has sido reconocido como Early Supporter de Meacodes Accessibility Tools — un agradecimiento especial a todos los que nos ayudan a construir una web más accesible 🌍"
+#: assets/admin/admin-theme.php:127
+msgid "Enable or Disable Meacodes Accessibility Tools:"
+msgstr "Activar o Desactivar Herramientas de Accesibilidad Meacodes:"
 
-msgid "With the upcoming Pro Version 2, you'll unlock early-access privileges such as:"
-msgstr "Con la próxima Pro Version 2, desbloquearás privilegios de acceso temprano como:"
+#: assets/admin/admin-theme.php:136
+msgid "Plugin Name:"
+msgstr "Nombre del Plugin:"
 
-msgid "Modern mobile-first responsive design"
-msgstr "Diseño responsivo moderno mobile-first"
+#: assets/admin/admin-theme.php:138 assets/Themes/Default_blue/theme.php:3
+#: assets/Themes/Default_blue/theme.php:18
+#: assets/Themes/Default_blue/theme.php:23
+msgid "Accessibility"
+msgstr "Accesibilidad"
 
-msgid "Smart accessibility enhancements"
-msgstr "Mejoras inteligentes de accesibilidad"
+#: assets/admin/admin-theme.php:140
+msgid ""
+"This means that the plugin name is a default and automatic translation of "
+"the word Accessibility."
+msgstr ""
+"Esto significa que el nombre del plugin es una traducción predeterminada y "
+"automática de la palabra Accesibilidad."
 
-msgid "WCAG 2.1 issue detection & analytics"
-msgstr "Detección de problemas WCAG 2.1 y análisis"
+#: assets/admin/admin-theme.php:143
+msgid ""
+"This name will be displayed opposite the plugin icon in the header section "
+"when the accessibility plugin is opened by the user on your website."
+msgstr ""
+"Este nombre se mostrará opuesto al icono del plugin en la sección del "
+"encabezado cuando el plugin de accesibilidad sea abierto por el usuario en "
+"tu sitio web."
 
-msgid "Deep customization options"
-msgstr "Opciones de personalización profunda"
+#: assets/admin/admin-theme.php:145
+msgid ""
+"If you do not want any text to be displayed in that section, Clear default "
+"name and save changes."
+msgstr ""
+"Si no quieres que se muestre texto en esa sección, Borra el nombre "
+"predeterminado y guarda los cambios."
 
-msgid "Your Early Supporter Badge will be verified automatically during the Pro 2 rollout. Stay tuned and learn more about the upcoming release at"
-msgstr "Tu Badge de Early Supporter será verificado automáticamente durante el lanzamiento de Pro 2. Mantente atento y aprende más sobre el próximo lanzamiento en"
+#: assets/admin/admin-theme.php:146
+msgid ""
+"If your site is multilingual (using Polylang), keep in mind that if you "
+"change this name, the name you choose will be displayed without translation "
+"and fixed in all languages unless you rebuild the plugins language file with "
+"Polylang and enter the translation of the chosen name. Also, if you want the "
+"chosen name to revert to the default name and be displayed translated in any "
+"language, reset settings once."
+msgstr ""
+"Si tu sitio es multilingüe (usando Polylang), ten en cuenta que si cambias "
+"este nombre, el nombre que elijas se mostrará sin traducción y fijo en todos "
+"los idiomas a menos que reconstruyas el archivo de idioma del plugin con "
+"Polylang e ingreses la traducción del nombre elegido. También, si quieres "
+"que el nombre elegido vuelva al nombre predeterminado y se muestre traducido "
+"en cualquier idioma, restablece la configuración una vez."
 
-msgid "👉 meacodes.com"
-msgstr "👉 meacodes.com"
+#: assets/admin/admin-theme.php:152
+msgid "Enable or Disable GDPR Notice:"
+msgstr "Activar o Desactivar Aviso GDPR:"
 
-msgid "This notice will hide for 24 hours once dismissed."
-msgstr "Este aviso se ocultará durante 24 horas una vez descartado."
+#: assets/admin/admin-theme.php:161
+msgid "Developed by label:"
+msgstr "Etiqueta Desarrollado por:"
 
+#: assets/admin/admin-theme.php:164
+msgid "Enable \"Developed by\" label"
+msgstr "Activar etiqueta \"Desarrollado por\""
+
+#: assets/admin/admin-theme.php:165
+msgid ""
+"Please turn the Developed by label on to support us and help the project "
+"move forward. "
+msgstr ""
+"Por favor activa la etiqueta Desarrollado por para apoyarnos y ayudar al "
+"proyecto a avanzar. "
+
+#: assets/admin/admin-theme.php:166
+msgid "You can also buy us a coffee on the"
+msgstr "También puedes comprarnos un café en la"
+
+#: assets/admin/admin-theme.php:166
+msgid "Donation page."
+msgstr "Página de donaciones."
+
+#: assets/admin/admin-theme.php:167
+msgid "Thanks for your supports. "
+msgstr "Gracias por tu apoyo. "
+
+#: assets/admin/admin-theme.php:229
+msgid "scanning please wait..."
+msgstr "escaneando, por favor espera…"
+
+#: assets/admin/admin-theme.php:264
+msgid "Just now"
+msgstr "Ahora mismo"
+
+#: assets/admin/admin-theme.php:285 assets/admin/admin-theme.php:664
+msgid "Pages with Issues"
+msgstr "Páginas con Problemas"
+
+#: assets/admin/admin-theme.php:304
+msgid "Issues Found:"
+msgstr "Problemas Encontrados:"
+
+#: assets/admin/admin-theme.php:321 assets/admin/admin-theme.php:635
+msgid "Scan Results"
+msgstr "Resultados del Escaneo"
+
+#: assets/admin/admin-theme.php:322 includes/class-quickscan-admin.php:159
+msgid "Completed"
+msgstr "Completado"
+
+#: assets/admin/admin-theme.php:326 assets/admin/admin-theme.php:640
+#: includes/class-quickscan-admin.php:164
+msgid "Last Scan"
+msgstr "Último Escaneo"
+
+#: assets/admin/admin-theme.php:330 assets/admin/admin-theme.php:646
+#: includes/class-quickscan-admin.php:176
+msgid "Pages Scanned"
+msgstr "Páginas Escaneadas"
+
+#: assets/admin/admin-theme.php:331 includes/class-quickscan-admin.php:177
+msgid "pages"
+msgstr "páginas"
+
+#: assets/admin/admin-theme.php:335 assets/admin/admin-theme.php:652
+#: includes/class-quickscan-admin.php:183
+msgid "Accessibility Issues Found"
+msgstr "Problemas de Accesibilidad Encontrados"
+
+#: assets/admin/admin-theme.php:345 assets/admin/admin-theme.php:349
+#: includes/class-quickscan-admin.php:274
+msgid "Scan failed. Please try again."
+msgstr "El escaneo falló. Por favor intenta de nuevo."
+
+#: assets/admin/admin-theme.php:366
+msgid ""
+"The Accessibility plugin provides a set of tools and features to create an "
+"easier and more inclusive user experience for users with various needs. You "
+"can enable or disable each of these features individually."
+msgstr ""
+"El plugin de Accesibilidad proporciona un conjunto de herramientas y "
+"características para crear una experiencia de usuario más fácil e inclusiva "
+"para usuarios con diversas necesidades. Puedes activar o desactivar cada una "
+"de estas características individualmente."
+
+#: assets/admin/admin-theme.php:370
+msgid "Font Size Feature:"
+msgstr "Característica de Tamaño de Fuente:"
+
+#: assets/admin/admin-theme.php:379
+msgid "Line Height Feature:"
+msgstr "Característica de Altura de Línea:"
+
+#: assets/admin/admin-theme.php:388
+msgid "Letter Spacing Feature:"
+msgstr "Característica de Espaciado de Letras:"
+
+#: assets/admin/admin-theme.php:397
+msgid "Dyslexia Mask Feature:"
+msgstr "Característica de Máscara de Dislexia:"
+
+#: assets/admin/admin-theme.php:406
+msgid "Grayscale Page Feature:"
+msgstr "Característica de Página en Escala de Grises:"
+
+#: assets/admin/admin-theme.php:415
+msgid "Contrast Feature:"
+msgstr "Característica de Contraste:"
+
+#: assets/admin/admin-theme.php:424
+msgid "Negative Feature:"
+msgstr "Característica de Negativo:"
+
+#: assets/admin/admin-theme.php:433
+msgid "Underlined Links Feature:"
+msgstr "Característica de Enlaces Subrayados:"
+
+#: assets/admin/admin-theme.php:442
+msgid "Highlight Links Feature:"
+msgstr "Característica de Resaltar Enlaces:"
+
+#: assets/admin/admin-theme.php:451
+msgid "Grayscale Images Feature:"
+msgstr "Característica de Imágenes en Escala de Grises:"
+
+#: assets/admin/admin-theme.php:460
+msgid "Black and white Feature:"
+msgstr "Característica de Blanco y Negro:"
+
+#: assets/admin/admin-theme.php:473
+msgid "Style Settings"
+msgstr "Configuración de Estilo"
+
+#: assets/admin/admin-theme.php:474
+msgid ""
+"Customize the plugins appearance to match your taste and needs using the "
+"style settings."
+msgstr ""
+"Personaliza la apariencia del plugin para que coincida con tu gusto y "
+"necesidades usando la configuración de estilo."
+
+#: assets/admin/admin-theme.php:478
+msgid "Plugin Button Size:"
+msgstr "Tamaño del Botón del Plugin:"
+
+#: assets/admin/admin-theme.php:485
+msgid "Plugin Button Border Radius:"
+msgstr "Radio del Borde del Botón del Plugin:"
+
+#: assets/admin/admin-theme.php:492
+msgid "Plugin Button Margin:"
+msgstr "Margen del Botón del Plugin:"
+
+#: assets/admin/admin-theme.php:499
+msgid "Plugin Button Icon Size:"
+msgstr "Tamaño del Icono del Botón del Plugin:"
+
+#: assets/admin/admin-theme.php:506
+msgid "Positionable by User:"
+msgstr "Posicionable por el Usuario:"
+
+#: assets/admin/admin-theme.php:514
+msgid ""
+"Enabling this option allows users to freely move the accessibility plugin "
+"around the page on desktop devices. Please note that this feature is not "
+"available on mobile devices."
+msgstr ""
+"Activar esta opción permite a los usuarios mover libremente el plugin de "
+"accesibilidad por la página en dispositivos de escritorio. Ten en cuenta que "
+"esta característica no está disponible en dispositivos móviles."
+
+#: assets/admin/admin-theme.php:518
+msgid "Plugin Position:"
+msgstr "Posición del Plugin:"
+
+#: assets/admin/admin-theme.php:523
+msgid "Bottom Left Corner"
+msgstr "Esquina Inferior Izquierda"
+
+#: assets/admin/admin-theme.php:524
+msgid "Bottom Right Corner"
+msgstr "Esquina Inferior Derecha"
+
+#: assets/admin/admin-theme.php:525
+msgid "Top Left Corner"
+msgstr "Esquina Superior Izquierda"
+
+#: assets/admin/admin-theme.php:526
+msgid "Top Right Corner"
+msgstr "Esquina Superior Derecha"
+
+#: assets/admin/admin-theme.php:542
+msgid "Background Color: "
+msgstr "Color de Fondo: "
+
+#: assets/admin/admin-theme.php:545
+msgid "Background color of plugin and logo border."
+msgstr "Color de fondo del plugin y borde del logo."
+
+#: assets/admin/admin-theme.php:549
+msgid "Labels Color: "
+msgstr "Color de Etiquetas: "
+
+#: assets/admin/admin-theme.php:552
+msgid "Color of the labels or name of each feature and Plugin name to."
+msgstr ""
+"Color de las etiquetas o nombre de cada característica y nombre del Plugin."
+
+#: assets/admin/admin-theme.php:556
+msgid "Divider Line Color: "
+msgstr "Color de Línea Divisoria: "
+
+#: assets/admin/admin-theme.php:559
+msgid "Color of plugin header & features section divider."
+msgstr ""
+"Color del encabezado del plugin y divisor de la sección de características."
+
+#: assets/admin/admin-theme.php:563
+msgid "Plugin button Color: "
+msgstr "Color del Botón del Plugin: "
+
+#: assets/admin/admin-theme.php:566
+msgid "Color Scheme for Plugin Logo."
+msgstr "Esquema de Color para el Logo del Plugin."
+
+#: assets/admin/admin-theme.php:570
+msgid "Accent Color: "
+msgstr "Color de Acento: "
+
+#: assets/admin/admin-theme.php:574
+msgid "Color scheme for:"
+msgstr "Esquema de color para:"
+
+#: assets/admin/admin-theme.php:576
+msgid "Active features and their toggle buttons on hover."
+msgstr ""
+"Características activas y sus botones de alternancia al pasar el cursor."
+
+#: assets/admin/admin-theme.php:577
+msgid "Dyslexia reading mask bars"
+msgstr "Barras de máscara de lectura para dislexia"
+
+#: assets/admin/admin-theme.php:583
+msgid "‌Buttons Color (Reset/Close):"
+msgstr "Color de Botones (Restablecer/Cerrar):"
+
+#: assets/admin/admin-theme.php:587
+msgid "Buttons Hover Color (Reset/Close): "
+msgstr "Color de Botones al Pasar el Cursor (Restablecer/Cerrar): "
+
+#: assets/admin/admin-theme.php:596 includes/class-quickscan-admin.php:56
+#: includes/class-quickscan-admin.php:57 includes/class-quickscan-admin.php:99
+#: includes/class-quickscan-admin.php:158
+msgid "Accessibility Quick Scan"
+msgstr "Escaneo Rápido de Accesibilidad"
+
+#: assets/admin/admin-theme.php:597
+msgid "Scan your website for accessibility issues manually."
+msgstr "Escanea tu sitio web para problemas de accesibilidad manualmente."
+
+#: assets/admin/admin-theme.php:600
+msgid "Manual Accessibility Scan"
+msgstr "Escaneo Manual de Accesibilidad"
+
+#: assets/admin/admin-theme.php:602
+msgid ""
+"Click the button below to scan your website for accessibility issues. This "
+"will check your pages for common accessibility problems."
+msgstr ""
+"Haz clic en el botón de abajo para escanear tu sitio web en busca de "
+"problemas de accesibilidad. Esto verificará tus páginas en busca de "
+"problemas comunes de accesibilidad."
+
+#: assets/admin/admin-theme.php:607
+msgid "Maximum Pages to Scan:"
+msgstr "Páginas Máximas a Escanear:"
+
+#: assets/admin/admin-theme.php:611
+msgid "(1-35 pages)"
+msgstr "(1-35 páginas)"
+
+#: assets/admin/admin-theme.php:616
+msgid "Run Accessibility Scan Now"
+msgstr "Ejecutar Escaneo de Accesibilidad Ahora"
+
+#: assets/admin/admin-theme.php:624
+msgid "Last Scan Results"
+msgstr "Resultados del Último Escaneo"
+
+#: assets/admin/admin-theme.php:701
+msgid "Save Changes"
+msgstr "Guardar Cambios"
+
+#: assets/admin/admin-theme.php:706
+msgid "Reset Settings"
+msgstr "Restablecer Configuración"
+
+#: assets/admin/admin-theme.php:710
+msgid ""
+"Save Changes will save all settings across all tabs. Reset Settings will "
+"restore all options to their default values."
+msgstr ""
+"Guardar Cambios guardará toda la configuración en todas las pestañas. "
+"Restablecer Configuración restaurará todas las opciones a sus valores "
+"predeterminados."
+
+#: assets/admin/admin-theme.php:799
+msgid "Accessibility Tools Version: "
+msgstr "Versión de Herramientas de Accesibilidad: "
+
+#: assets/Themes/Default_blue/theme.php:17
+msgid "Open/Close Accessibility Options"
+msgstr "Abrir/Cerrar Opciones de Accesibilidad"
+
+#: assets/Themes/Default_blue/theme.php:22
+msgid "Drag and move the accessibility box"
+msgstr "Arrastrar y mover la caja de accesibilidad"
+
+#: assets/Themes/Default_blue/theme.php:26
+msgid "Click to read GDPR Notice"
+msgstr "Haz clic para leer el Aviso GDPR"
+
+#: assets/Themes/Default_blue/theme.php:37
+msgid "Font Size"
+msgstr "Tamaño de Fuente"
+
+#: assets/Themes/Default_blue/theme.php:42
+msgid "‌Normal"
+msgstr "Normal"
+
+#: assets/Themes/Default_blue/theme.php:54
+msgid "Line Height"
+msgstr "Altura de Línea"
+
+#: assets/Themes/Default_blue/theme.php:57
+#: assets/Themes/Default_blue/theme.php:70
+msgid "Normal"
+msgstr "Normal"
+
+#: assets/Themes/Default_blue/theme.php:67
+msgid "Letter Spacing"
+msgstr "Espaciado de Letras"
+
+#: assets/Themes/Default_blue/theme.php:82
+msgid "Dyslexia Mask"
+msgstr "Máscara de Dislexia"
+
+#: assets/Themes/Default_blue/theme.php:90
+msgid "Grayscale Page"
+msgstr "Página en Escala de Grises"
+
+#: assets/Themes/Default_blue/theme.php:98
+msgid "Contrast"
+msgstr "Contraste"
+
+#: assets/Themes/Default_blue/theme.php:106
+msgid "Negative"
+msgstr "Negativo"
+
+#: assets/Themes/Default_blue/theme.php:114
+msgid "Underlined Links"
+msgstr "Enlaces Subrayados"
+
+#: assets/Themes/Default_blue/theme.php:122
+msgid "Highlight Links"
+msgstr "Resaltar Enlaces"
+
+#: assets/Themes/Default_blue/theme.php:130
+msgid "Grayscale Images"
+msgstr "Imágenes en Escala de Grises"
+
+#: assets/Themes/Default_blue/theme.php:138
+msgid "Black and white"
+msgstr "Blanco y negro"
+
+#: assets/Themes/Default_blue/theme.php:144
+msgid "Developed by "
+msgstr "Desarrollado por "
+
+#: assets/Themes/Default_blue/theme.php:146
+msgid "Reset"
+msgstr "Restablecer"
+
+#: assets/Themes/Default_blue/theme.php:147
+msgid "Close"
+msgstr "Cerrar"
+
+#: assets/Themes/Default_blue/theme.php:152
+msgid "GDPR Notice:"
+msgstr "Aviso GDPR:"
+
+#: assets/Themes/Default_blue/theme.php:153
+msgid ""
+"This plugin uses cookies to enhance your experience and provide personalized "
+"accessibility settings. These cookies are stored in your browser and allow "
+"us to remember your preferences for font size, color schemes, and other "
+"accessibility features. By using this plugin, you consent to the use of "
+"cookies for these purposes. You can delete or block cookies in your browser "
+"settings at any time. Please note that doing so may affect your experience "
+"on the site."
+msgstr ""
+"Este plugin utiliza cookies para mejorar tu experiencia y proporcionar "
+"configuraciones de accesibilidad personalizadas. Estas cookies se almacenan "
+"en tu navegador y nos permiten recordar tus preferencias para el tamaño de "
+"fuente, esquemas de color y otras características de accesibilidad. Al usar "
+"este plugin, consientes el uso de cookies para estos propósitos. Puedes "
+"eliminar o bloquear cookies en la configuración de tu navegador en cualquier "
+"momento. Ten en cuenta que hacerlo puede afectar tu experiencia en el sitio."
+
+#: includes/class-admin-banner.php:129
+msgid "Close banner"
+msgstr "Cerrar banner"
+
+#: includes/class-admin-banner.php:134
+msgid "🎉 Congratulations!"
+msgstr "🎉 ¡Felicidades!"
+
+#. translators: %s: Plugin name
+#: includes/class-admin-banner.php:139
+#, php-format
 msgid "You've been recognized as an %s of Meacodes Accessibility Tools."
-msgstr "Has sido reconocido como %s de Meacodes Accessibility Tools."
+msgstr ""
+"Has sido reconocido como un %s de Herramientas de Accesibilidad Meacodes."
 
-msgid "As part of the upcoming %s rollout, early supporters will receive an exclusive %s and extended Pro access privileges."
-msgstr "Como parte del próximo lanzamiento de %s, los early supporters recibirán un %s exclusivo y privilegios de acceso Pro extendidos."
+#. translators: %1$s: Pro Version 2, %2$s: Early Supporter Badge
+#: includes/class-admin-banner.php:149
+#, php-format
+msgid ""
+"As part of the upcoming %1$s rollout, early supporters will receive an "
+"exclusive %2$s and extended Pro access privileges."
+msgstr ""
+"Como parte del próximo lanzamiento de %1$s, los primeros seguidores "
+"recibirán una %2$s exclusiva y privilegios de acceso Pro extendidos."
 
+#: includes/class-admin-banner.php:157
 msgid "To learn how the badge system works and how sites are verified,"
-msgstr "Para aprender cómo funciona el sistema de insignias y cómo se verifican los sitios,"
+msgstr ""
+"Para aprender cómo funciona el sistema de insignias y cómo se verifican los "
+"sitios,"
 
-msgid "👉 visit meacodes.com/early-supporter"
-msgstr "👉 visita meacodes.com/early-supporter"
+#: includes/class-admin-banner.php:158
+msgid "👉 visit meacodes.com"
+msgstr "👉 visita meacodes.com"
+
+#: includes/class-admin-banner.php:161
+msgid "This notice will hide for 24 hours once dismissed."
+msgstr "Este aviso se ocultará por 24 horas una vez descartado."
+
+#: includes/class-admin-banner.php:165
+msgid "Meacodes Pro Badge"
+msgstr "Insignia Meacodes Pro"
+
+#: includes/class-admin-banner.php:179
+msgid "Security check failed"
+msgstr "Verificación de seguridad falló"
+
+#: includes/class-admin-banner.php:184
+msgid "Insufficient permissions"
+msgstr "Permisos insuficientes"
+
+#: includes/class-admin-banner.php:191
+msgid "Banner dismissed successfully"
+msgstr "Banner descartado exitosamente"
+
+#: includes/class-quickscan-admin.php:130
+msgid "Unable to get scan status:"
+msgstr "No se pudo obtener el estado del escaneo:"
+
+#: includes/class-quickscan-admin.php:133
+msgid "MeacodesQuickScan_Scheduler class not found"
+msgstr "Clase MeacodesQuickScan_Scheduler no encontrada"
+
+#: includes/class-quickscan-admin.php:138
+#: includes/class-quickscan-admin.php:237
+msgid "Error:"
+msgstr "Error:"
+
+#: includes/class-quickscan-admin.php:138
+msgid "Unable to load accessibility scan data:"
+msgstr "No se pudieron cargar los datos del escaneo de accesibilidad:"
+
+#: includes/class-quickscan-admin.php:151
+msgid "Scan is currently running..."
+msgstr "El escaneo se está ejecutando actualmente..."
+
+#: includes/class-quickscan-admin.php:153
+msgid "Please wait while we scan your website for accessibility issues."
+msgstr ""
+"Por favor espera mientras escaneamos tu sitio web en busca de problemas de "
+"accesibilidad."
+
+#: includes/class-quickscan-admin.php:189
+msgid "View Details"
+msgstr "Ver Detalles"
+
+#: includes/class-quickscan-admin.php:203
+msgid "No Scan Results Yet"
+msgstr "Aún No Hay Resultados de Escaneo"
+
+#: includes/class-quickscan-admin.php:205
+msgid "Run your first accessibility scan to see results here."
+msgstr "Ejecuta tu primer escaneo de accesibilidad para ver resultados aquí."
+
+#: includes/class-quickscan-admin.php:211
+msgid "Error"
+msgstr "Error"
+
+#: includes/class-quickscan-admin.php:218
+msgid "Lightweight summary only."
+msgstr "Solo resumen ligero."
+
+#: includes/class-quickscan-admin.php:218
+msgid "Full page-by-page reports & fixes guides will be available in Pro v2."
+msgstr ""
+"Los informes completos página por página y las guías de reparación estarán "
+"disponibles en Pro v2."
+
+#: includes/class-quickscan-admin.php:222
+msgid "Read More / Join Airdrop"
+msgstr "Leer Más / Unirse al Airdrop"
+
+#: includes/class-quickscan-admin.php:237
+msgid "Unable to display accessibility scan widget."
+msgstr "No se pudo mostrar el widget de escaneo de accesibilidad."
+
+#: includes/class-quickscan-admin.php:249
+#: includes/class-quickscan-scheduler.php:69
+#: includes/class-quickscan-scheduler.php:127
+msgid "You do not have permission to run scans."
+msgstr "No tienes permisos para ejecutar escaneos."
+
+#: includes/class-quickscan-admin.php:272
+msgid "Scan is running..."
+msgstr "El escaneo está ejecutándose..."
+
+#: includes/class-quickscan-admin.php:273
+msgid "Scan completed successfully!"
+msgstr "¡Escaneo completado exitosamente!"
+
+#. translators: %d is the number of images without alt text
+#: includes/class-quickscan-checks.php:64
+#, php-format
+msgid "%d images without alt text"
+msgstr "%d imágenes sin texto alternativo"
+
+#. translators: %d is the number of form elements without labels
+#: includes/class-quickscan-checks.php:71
+#, php-format
+msgid "%d form elements without labels"
+msgstr "%d elementos de formulario sin etiquetas"
+
+#. translators: %d is the number of missing language declarations
+#: includes/class-quickscan-checks.php:78
+#, php-format
+msgid "%d missing language declaration"
+msgstr "%d declaración de idioma faltante"
+
+#. translators: %d is the number of buttons without accessible names
+#: includes/class-quickscan-checks.php:85
+#, php-format
+msgid "%d buttons without accessible names"
+msgstr "%d botones sin nombres accesibles"
+
+#. translators: %d is the number of tables without proper headers
+#: includes/class-quickscan-checks.php:92
+#, php-format
+msgid "%d tables without proper headers"
+msgstr "%d tablas sin encabezados apropiados"
+
+#. translators: %d is the number of empty or unclear links
+#: includes/class-quickscan-checks.php:100
+#, php-format
+msgid "%d empty or unclear links"
+msgstr "%d enlaces vacíos o poco claros"
+
+#. translators: %d is the number of heading structure issues
+#: includes/class-quickscan-checks.php:107
+#, php-format
+msgid "%d heading structure issues"
+msgstr "%d problemas de estructura de encabezados"
+
+#. translators: %d is the number of missing skip links
+#: includes/class-quickscan-checks.php:114
+#, php-format
+msgid "%d missing skip links"
+msgstr "%d enlaces de salto faltantes"
+
+#. translators: %d is the number of missing focus indicators
+#: includes/class-quickscan-checks.php:121
+#, php-format
+msgid "%d missing focus indicators"
+msgstr "%d indicadores de foco faltantes"
+
+#. translators: %d is the number of missing landmark roles
+#: includes/class-quickscan-checks.php:128
+#, php-format
+msgid "%d missing landmark roles"
+msgstr "%d roles de referencia faltantes"
+
+#. translators: %d is the number of form validation issues
+#: includes/class-quickscan-checks.php:135
+#, php-format
+msgid "%d form validation issues"
+msgstr "%d problemas de validación de formularios"
+
+#. translators: %d is the number of potential color contrast issues
+#: includes/class-quickscan-checks.php:143
+#, php-format
+msgid "%d potential color contrast issues"
+msgstr "%d problemas potenciales de contraste de color"
+
+#. translators: %d is the number of motion/animation issues
+#: includes/class-quickscan-checks.php:150
+#, php-format
+msgid "%d motion/animation issues"
+msgstr "%d problemas de movimiento/animación"
+
+#. translators: %d is the number of text spacing issues
+#: includes/class-quickscan-checks.php:157
+#, php-format
+msgid "%d text spacing issues"
+msgstr "%d problemas de espaciado de texto"
+
+#: includes/class-quickscan-checks.php:551
+msgid "A-Level Issues"
+msgstr "Problemas de Nivel A"
+
+#: includes/class-quickscan-checks.php:552
+msgid "Basic accessibility: Images, forms, language, buttons, tables"
+msgstr "Accesibilidad básica: Imágenes, formularios, idioma, botones, tablas"
+
+#: includes/class-quickscan-checks.php:555
+msgid "AA-Level Issues"
+msgstr "Problemas de Nivel AA"
+
+#: includes/class-quickscan-checks.php:556
+msgid "Enhanced accessibility: Links, headings, navigation, focus, landmarks"
+msgstr ""
+"Accesibilidad mejorada: Enlaces, encabezados, navegación, enfoque, puntos de "
+"referencia"
+
+#: includes/class-quickscan-checks.php:559
+msgid "AAA-Level Issues"
+msgstr "Problemas de Nivel AAA"
+
+#: includes/class-quickscan-checks.php:560
+msgid "Advanced accessibility: Contrast, motion, text spacing"
+msgstr "Accesibilidad avanzada: Contraste, movimiento, espaciado de texto"
+
+#: includes/class-quickscan-scheduler.php:65
+msgid "Invalid nonce."
+msgstr "Nonce inválido."
+
+#: includes/class-quickscan-scheduler.php:73
+#: includes/class-quickscan-scheduler.php:132
+msgid "A scan is already running. Please wait for it to complete."
+msgstr "Un escaneo ya está ejecutándose. Por favor espera a que se complete."
+
+#: includes/class-quickscan-scheduler.php:156
+msgid "Scan failed to complete."
+msgstr "El escaneo falló al completarse."
+
+#: meacodes-accessibility-tools.php:82
+msgid "Mea Accessibility"
+msgstr "Accesibilidad Mea"
+
+#: meacodes-accessibility-tools.php:91 meacodes-accessibility-tools.php:92
+msgid "Settings"
+msgstr "Configuración"

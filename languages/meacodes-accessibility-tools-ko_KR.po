@@ -1,0 +1,797 @@
+# Copyright (C) 2025 Meacodes Development Solutions
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Meacodes Accessibility Tools 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/trunk\n"
+"POT-Creation-Date: 2025-10-18T19:27:39+00:00\n"
+"PO-Revision-Date: 2025-10-18 22:47+0330\n"
+"Last-Translator: \n"
+"Language-Team: meacodes <info@meacodes.com>\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
+"X-Domain: meacodes-accessibility-tools\n"
+
+#. Plugin Name of the plugin
+#: meacodes-accessibility-tools.php meacodes-accessibility-tools.php:81
+msgid "Meacodes Accessibility Tools"
+msgstr "Meacodes 접근성 도구"
+
+#. Plugin URI of the plugin
+#: meacodes-accessibility-tools.php
+msgid "https://www.meacodes.com/accessibility"
+msgstr "https://www.meacodes.com/accessibility"
+
+#. Description of the plugin
+#: meacodes-accessibility-tools.php
+msgid ""
+"This is an accessibility tools for people with disabilities to use the web "
+"easily."
+msgstr "장애인이 웹을 쉽게 사용할 수 있도록 돕는 접근성 도구입니다."
+
+#. Author of the plugin
+#: meacodes-accessibility-tools.php assets/admin/admin-theme.php:797
+msgid "Meacodes Development Solutions"
+msgstr "Meacodes 개발 솔루션"
+
+#. Author URI of the plugin
+#: meacodes-accessibility-tools.php
+msgid "https://www.meacodes.com"
+msgstr "https://www.meacodes.com"
+
+#: assets/admin/admin-theme.php:91
+msgid "jQuery is not loaded!"
+msgstr "jQuery가 로드되지 않았습니다!"
+
+#: assets/admin/admin-theme.php:97
+msgid "General"
+msgstr "일반"
+
+#: assets/admin/admin-theme.php:98 assets/admin/admin-theme.php:365
+msgid "Features"
+msgstr "기능"
+
+#: assets/admin/admin-theme.php:99
+msgid "Style"
+msgstr "스타일"
+
+#: assets/admin/admin-theme.php:100
+msgid "Scan"
+msgstr "스캔"
+
+#: assets/admin/admin-theme.php:108
+msgid "Attention"
+msgstr "주의"
+
+#: assets/admin/admin-theme.php:109
+msgid ""
+"We updated the plugin button logic to enable more customization. If after "
+"updating it does not work on your site, this is likely a cache issue. Please "
+"clear your server and browser cache, then refresh the page."
+msgstr ""
+"더 많은 사용자 정의를 가능하게 하기 위해 플러그인 버튼 로직을 업데이트했습니"
+"다. 업데이트 후 사이트에서 작동하지 않는다면 캐시 문제일 가능성이 높습니다. "
+"서버와 브라우저 캐시를 지우고 페이지를 새로고침해 주세요."
+
+#: assets/admin/admin-theme.php:111
+msgid "Close notice"
+msgstr "알림 닫기"
+
+#: assets/admin/admin-theme.php:120
+msgid "General Settings"
+msgstr "일반 설정"
+
+#: assets/admin/admin-theme.php:127
+msgid "Enable or Disable Meacodes Accessibility Tools:"
+msgstr "Meacodes 접근성 도구 활성화 또는 비활성화:"
+
+#: assets/admin/admin-theme.php:136
+msgid "Plugin Name:"
+msgstr "플러그인 이름:"
+
+#: assets/admin/admin-theme.php:138 assets/Themes/Default_blue/theme.php:3
+#: assets/Themes/Default_blue/theme.php:18
+#: assets/Themes/Default_blue/theme.php:23
+msgid "Accessibility"
+msgstr "접근성"
+
+#: assets/admin/admin-theme.php:140
+msgid ""
+"This means that the plugin name is a default and automatic translation of "
+"the word Accessibility."
+msgstr ""
+"이는 플러그인 이름이 접근성이라는 단어의 기본 및 자동 번역임을 의미합니다."
+
+#: assets/admin/admin-theme.php:143
+msgid ""
+"This name will be displayed opposite the plugin icon in the header section "
+"when the accessibility plugin is opened by the user on your website."
+msgstr ""
+"이 이름은 사용자가 웹사이트에서 접근성 플러그인을 열 때 헤더 섹션의 플러그인 "
+"아이콘 반대편에 표시됩니다."
+
+#: assets/admin/admin-theme.php:145
+msgid ""
+"If you do not want any text to be displayed in that section, Clear default "
+"name and save changes."
+msgstr ""
+"해당 섹션에 텍스트가 표시되지 않기를 원한다면 기본 이름을 지우고 변경사항을 "
+"저장하세요."
+
+#: assets/admin/admin-theme.php:146
+msgid ""
+"If your site is multilingual (using Polylang), keep in mind that if you "
+"change this name, the name you choose will be displayed without translation "
+"and fixed in all languages unless you rebuild the plugins language file with "
+"Polylang and enter the translation of the chosen name. Also, if you want the "
+"chosen name to revert to the default name and be displayed translated in any "
+"language, reset settings once."
+msgstr ""
+"사이트가 다국어인 경우(Polylang 사용), 이 이름을 변경하면 선택한 이름이 번역 "
+"없이 표시되고 Polylang으로 플러그인 언어 파일을 재구성하고 선택한 이름의 번역"
+"을 입력하지 않는 한 모든 언어에서 고정됩니다. 또한 선택한 이름이 기본 이름으"
+"로 되돌아가고 모든 언어에서 번역되어 표시되기를 원한다면 설정을 한 번 재설정"
+"하세요."
+
+#: assets/admin/admin-theme.php:152
+msgid "Enable or Disable GDPR Notice:"
+msgstr "GDPR 알림 활성화 또는 비활성화:"
+
+#: assets/admin/admin-theme.php:161
+msgid "Developed by label:"
+msgstr "개발자 라벨:"
+
+#: assets/admin/admin-theme.php:164
+msgid "Enable \"Developed by\" label"
+msgstr "\"개발자\" 라벨 활성화"
+
+#: assets/admin/admin-theme.php:165
+msgid ""
+"Please turn the Developed by label on to support us and help the project "
+"move forward. "
+msgstr ""
+"저희를 지원하고 프로젝트가 발전하도록 도와주시려면 개발자 라벨을 켜주세요. "
+
+#: assets/admin/admin-theme.php:166
+msgid "You can also buy us a coffee on the"
+msgstr "또한 다음에서 저희에게 커피를 사주실 수 있습니다"
+
+#: assets/admin/admin-theme.php:166
+msgid "Donation page."
+msgstr "기부 페이지에서."
+
+#: assets/admin/admin-theme.php:167
+msgid "Thanks for your supports. "
+msgstr "지원해 주셔서 감사합니다. "
+
+#: assets/admin/admin-theme.php:229
+msgid "scanning please wait..."
+msgstr "스캔 중입니다. 잠시만 기다려 주세요…"
+
+#: assets/admin/admin-theme.php:264
+msgid "Just now"
+msgstr "방금 전"
+
+#: assets/admin/admin-theme.php:285 assets/admin/admin-theme.php:664
+msgid "Pages with Issues"
+msgstr "문제가 있는 페이지"
+
+#: assets/admin/admin-theme.php:304
+
+msgid "Issues Found:"
+msgstr "발견된 문제:"
+
+#: assets/admin/admin-theme.php:321 assets/admin/admin-theme.php:635
+msgid "Scan Results"
+msgstr "스캔 결과"
+
+#: assets/admin/admin-theme.php:322 includes/class-quickscan-admin.php:159
+msgid "Completed"
+msgstr "완료됨"
+
+#: assets/admin/admin-theme.php:326 assets/admin/admin-theme.php:640
+#: includes/class-quickscan-admin.php:164
+msgid "Last Scan"
+msgstr "마지막 스캔"
+
+#: assets/admin/admin-theme.php:330 assets/admin/admin-theme.php:646
+#: includes/class-quickscan-admin.php:176
+msgid "Pages Scanned"
+msgstr "스캔된 페이지"
+
+#: assets/admin/admin-theme.php:331 includes/class-quickscan-admin.php:177
+msgid "pages"
+msgstr "페이지"
+
+#: assets/admin/admin-theme.php:335 assets/admin/admin-theme.php:652
+#: includes/class-quickscan-admin.php:183
+msgid "Accessibility Issues Found"
+msgstr "접근성 문제 발견됨"
+
+#: assets/admin/admin-theme.php:345 assets/admin/admin-theme.php:349
+#: includes/class-quickscan-admin.php:274
+msgid "Scan failed. Please try again."
+msgstr "스캔에 실패했습니다. 다시 시도해 주세요."
+
+#: assets/admin/admin-theme.php:366
+msgid ""
+"The Accessibility plugin provides a set of tools and features to create an "
+"easier and more inclusive user experience for users with various needs. You "
+"can enable or disable each of these features individually."
+msgstr ""
+"접근성 플러그인은 다양한 요구사항을 가진 사용자를 위해 더 쉽고 포용적인 사용"
+"자 경험을 만들기 위한 도구와 기능 세트를 제공합니다. 이러한 기능들을 개별적으"
+"로 활성화하거나 비활성화할 수 있습니다."
+
+#: assets/admin/admin-theme.php:370
+msgid "Font Size Feature:"
+msgstr "글꼴 크기 기능:"
+
+#: assets/admin/admin-theme.php:379
+msgid "Line Height Feature:"
+msgstr "줄 간격 기능:"
+
+#: assets/admin/admin-theme.php:388
+msgid "Letter Spacing Feature:"
+msgstr "글자 간격 기능:"
+
+#: assets/admin/admin-theme.php:397
+msgid "Dyslexia Mask Feature:"
+msgstr "난독증 마스크 기능:"
+
+#: assets/admin/admin-theme.php:406
+msgid "Grayscale Page Feature:"
+msgstr "회색조 페이지 기능:"
+
+#: assets/admin/admin-theme.php:415
+msgid "Contrast Feature:"
+msgstr "대비 기능:"
+
+#: assets/admin/admin-theme.php:424
+msgid "Negative Feature:"
+msgstr "네거티브 기능:"
+
+#: assets/admin/admin-theme.php:433
+msgid "Underlined Links Feature:"
+msgstr "밑줄 링크 기능:"
+
+#: assets/admin/admin-theme.php:442
+msgid "Highlight Links Feature:"
+msgstr "링크 강조 기능:"
+
+#: assets/admin/admin-theme.php:451
+msgid "Grayscale Images Feature:"
+msgstr "회색조 이미지 기능:"
+
+#: assets/admin/admin-theme.php:460
+msgid "Black and white Feature:"
+msgstr "흑백 기능:"
+
+#: assets/admin/admin-theme.php:473
+msgid "Style Settings"
+msgstr "스타일 설정"
+
+#: assets/admin/admin-theme.php:474
+msgid ""
+"Customize the plugins appearance to match your taste and needs using the "
+"style settings."
+msgstr ""
+"스타일 설정을 사용하여 플러그인의 외관을 취향과 요구사항에 맞게 사용자 정의하"
+"세요."
+
+#: assets/admin/admin-theme.php:478
+msgid "Plugin Button Size:"
+msgstr "플러그인 버튼 크기:"
+
+#: assets/admin/admin-theme.php:485
+msgid "Plugin Button Border Radius:"
+msgstr "플러그인 버튼 테두리 반지름:"
+
+#: assets/admin/admin-theme.php:492
+msgid "Plugin Button Margin:"
+msgstr "플러그인 버튼 여백:"
+
+#: assets/admin/admin-theme.php:499
+msgid "Plugin Button Icon Size:"
+msgstr "플러그인 버튼 아이콘 크기:"
+
+#: assets/admin/admin-theme.php:506
+msgid "Positionable by User:"
+msgstr "사용자가 위치 조정 가능:"
+
+#: assets/admin/admin-theme.php:514
+msgid ""
+"Enabling this option allows users to freely move the accessibility plugin "
+"around the page on desktop devices. Please note that this feature is not "
+"available on mobile devices."
+msgstr ""
+"이 옵션을 활성화하면 사용자가 데스크톱 장치에서 접근성 플러그인을 페이지 주변"
+"으로 자유롭게 이동할 수 있습니다. 이 기능은 모바일 장치에서는 사용할 수 없습"
+"니다."
+
+#: assets/admin/admin-theme.php:518
+msgid "Plugin Position:"
+msgstr "플러그인 위치:"
+
+#: assets/admin/admin-theme.php:523
+msgid "Bottom Left Corner"
+msgstr "왼쪽 하단 모서리"
+
+#: assets/admin/admin-theme.php:524
+msgid "Bottom Right Corner"
+msgstr "오른쪽 하단 모서리"
+
+#: assets/admin/admin-theme.php:525
+msgid "Top Left Corner"
+msgstr "왼쪽 상단 모서리"
+
+#: assets/admin/admin-theme.php:526
+msgid "Top Right Corner"
+msgstr "오른쪽 상단 모서리"
+
+#: assets/admin/admin-theme.php:542
+msgid "Background Color: "
+msgstr "배경색: "
+
+#: assets/admin/admin-theme.php:545
+msgid "Background color of plugin and logo border."
+msgstr "플러그인 및 로고 테두리의 배경색."
+
+#: assets/admin/admin-theme.php:549
+msgid "Labels Color: "
+msgstr "라벨 색상: "
+
+#: assets/admin/admin-theme.php:552
+msgid "Color of the labels or name of each feature and Plugin name to."
+msgstr "각 기능의 라벨 또는 이름과 플러그인 이름의 색상."
+
+#: assets/admin/admin-theme.php:556
+msgid "Divider Line Color: "
+msgstr "구분선 색상: "
+
+#: assets/admin/admin-theme.php:559
+msgid "Color of plugin header & features section divider."
+msgstr "플러그인 헤더 및 기능 섹션 구분선의 색상."
+
+#: assets/admin/admin-theme.php:563
+msgid "Plugin button Color: "
+msgstr "플러그인 버튼 색상: "
+
+#: assets/admin/admin-theme.php:566
+msgid "Color Scheme for Plugin Logo."
+msgstr "플러그인 로고용 색상 구성표."
+
+#: assets/admin/admin-theme.php:570
+msgid "Accent Color: "
+msgstr "강조 색상: "
+
+#: assets/admin/admin-theme.php:574
+msgid "Color scheme for:"
+msgstr "색상 구성표:"
+
+#: assets/admin/admin-theme.php:576
+msgid "Active features and their toggle buttons on hover."
+msgstr "활성 기능과 마우스 오버 시 토글 버튼."
+
+#: assets/admin/admin-theme.php:577
+msgid "Dyslexia reading mask bars"
+msgstr "난독증 읽기 마스크 바"
+
+#: assets/admin/admin-theme.php:583
+msgid "‌Buttons Color (Reset/Close):"
+msgstr "버튼 색상 (초기화/닫기):"
+
+#: assets/admin/admin-theme.php:587
+msgid "Buttons Hover Color (Reset/Close): "
+msgstr "버튼 호버 색상 (초기화/닫기): "
+
+#: assets/admin/admin-theme.php:596 includes/class-quickscan-admin.php:56
+#: includes/class-quickscan-admin.php:57 includes/class-quickscan-admin.php:99
+#: includes/class-quickscan-admin.php:158
+msgid "Accessibility Quick Scan"
+msgstr "접근성 빠른 스캔"
+
+#: assets/admin/admin-theme.php:597
+msgid "Scan your website for accessibility issues manually."
+msgstr "웹사이트의 접근성 문제를 수동으로 스캔하세요."
+
+#: assets/admin/admin-theme.php:600
+msgid "Manual Accessibility Scan"
+msgstr "수동 접근성 스캔"
+
+#: assets/admin/admin-theme.php:602
+msgid ""
+"Click the button below to scan your website for accessibility issues. This "
+"will check your pages for common accessibility problems."
+msgstr ""
+"아래 버튼을 클릭하여 웹사이트의 접근성 문제를 스캔하세요. 이는 일반적인 접근"
+"성 문제에 대해 페이지를 확인합니다."
+
+#: assets/admin/admin-theme.php:607
+msgid "Maximum Pages to Scan:"
+msgstr "스캔할 최대 페이지:"
+
+#: assets/admin/admin-theme.php:611
+msgid "(1-35 pages)"
+msgstr "(1-35 페이지)"
+
+#: assets/admin/admin-theme.php:616
+msgid "Run Accessibility Scan Now"
+msgstr "지금 접근성 스캔 실행"
+
+#: assets/admin/admin-theme.php:624
+msgid "Last Scan Results"
+msgstr "마지막 스캔 결과"
+
+#: assets/admin/admin-theme.php:701
+msgid "Save Changes"
+msgstr "변경사항 저장"
+
+#: assets/admin/admin-theme.php:706
+msgid "Reset Settings"
+msgstr "설정 재설정"
+
+#: assets/admin/admin-theme.php:710
+msgid ""
+"Save Changes will save all settings across all tabs. Reset Settings will "
+"restore all options to their default values."
+msgstr ""
+"변경사항 저장은 모든 탭의 모든 설정을 저장합니다. 설정 재설정은 모든 옵션을 "
+"기본값으로 복원합니다."
+
+#: assets/admin/admin-theme.php:799
+msgid "Accessibility Tools Version: "
+msgstr "접근성 도구 버전: "
+
+#: assets/Themes/Default_blue/theme.php:17
+msgid "Open/Close Accessibility Options"
+msgstr "접근성 옵션 열기/닫기"
+
+#: assets/Themes/Default_blue/theme.php:22
+msgid "Drag and move the accessibility box"
+msgstr "접근성 상자를 드래그하여 이동"
+
+#: assets/Themes/Default_blue/theme.php:26
+msgid "Click to read GDPR Notice"
+msgstr "GDPR 알림을 읽으려면 클릭"
+
+#: assets/Themes/Default_blue/theme.php:37
+msgid "Font Size"
+msgstr "글꼴 크기"
+
+#: assets/Themes/Default_blue/theme.php:42
+msgid "‌Normal"
+msgstr "‌일반"
+
+#: assets/Themes/Default_blue/theme.php:54
+msgid "Line Height"
+msgstr "줄 간격"
+
+#: assets/Themes/Default_blue/theme.php:57
+#: assets/Themes/Default_blue/theme.php:70
+msgid "Normal"
+msgstr "일반"
+
+#: assets/Themes/Default_blue/theme.php:67
+msgid "Letter Spacing"
+msgstr "글자 간격"
+
+#: assets/Themes/Default_blue/theme.php:82
+msgid "Dyslexia Mask"
+msgstr "난독증 마스크"
+
+#: assets/Themes/Default_blue/theme.php:90
+msgid "Grayscale Page"
+msgstr "회색조 페이지"
+
+#: assets/Themes/Default_blue/theme.php:98
+msgid "Contrast"
+msgstr "대비"
+
+#: assets/Themes/Default_blue/theme.php:106
+msgid "Negative"
+msgstr "네거티브"
+
+#: assets/Themes/Default_blue/theme.php:114
+msgid "Underlined Links"
+msgstr "밑줄 링크"
+
+#: assets/Themes/Default_blue/theme.php:122
+msgid "Highlight Links"
+msgstr "링크 강조"
+
+#: assets/Themes/Default_blue/theme.php:130
+msgid "Grayscale Images"
+msgstr "회색조 이미지"
+
+#: assets/Themes/Default_blue/theme.php:138
+msgid "Black and white"
+msgstr "흑백"
+
+#: assets/Themes/Default_blue/theme.php:144
+msgid "Developed by "
+msgstr "개발: "
+
+#: assets/Themes/Default_blue/theme.php:146
+msgid "Reset"
+msgstr "초기화"
+
+#: assets/Themes/Default_blue/theme.php:147
+msgid "Close"
+msgstr "닫기"
+
+#: assets/Themes/Default_blue/theme.php:152
+msgid "GDPR Notice:"
+msgstr "GDPR 알림:"
+
+#: assets/Themes/Default_blue/theme.php:153
+msgid ""
+"This plugin uses cookies to enhance your experience and provide personalized "
+"accessibility settings. These cookies are stored in your browser and allow "
+"us to remember your preferences for font size, color schemes, and other "
+"accessibility features. By using this plugin, you consent to the use of "
+"cookies for these purposes. You can delete or block cookies in your browser "
+"settings at any time. Please note that doing so may affect your experience "
+"on the site."
+msgstr ""
+"이 플러그인은 사용자 경험을 향상시키고 개인화된 접근성 설정을 제공하기 위해 "
+"쿠키를 사용합니다. 이러한 쿠키는 브라우저에 저장되며 글꼴 크기, 색상 구성표 "
+"및 기타 접근성 기능에 대한 사용자 기본 설정을 기억할 수 있게 해줍니다. 이 플"
+"러그인을 사용함으로써 이러한 목적을 위한 쿠키 사용에 동의하게 됩니다. 언제든"
+"지 브라우저 설정에서 쿠키를 삭제하거나 차단할 수 있습니다. 이렇게 하면 사이트"
+"에서의 경험에 영향을 줄 수 있다는 점을 유의하시기 바랍니다."
+
+#: includes/class-admin-banner.php:129
+msgid "Close banner"
+msgstr "배너 닫기"
+
+#: includes/class-admin-banner.php:134
+msgid "🎉 Congratulations!"
+msgstr "🎉 축하합니다!"
+
+#. translators: %s: Plugin name
+#: includes/class-admin-banner.php:139
+#, php-format
+msgid "You've been recognized as an %s of Meacodes Accessibility Tools."
+msgstr "Meacodes 접근성 도구의 %s로 인정받았습니다."
+
+#. translators: %1$s: Pro Version 2, %2$s: Early Supporter Badge
+#: includes/class-admin-banner.php:149
+#, php-format
+msgid ""
+"As part of the upcoming %1$s rollout, early supporters will receive an "
+"exclusive %2$s and extended Pro access privileges."
+msgstr ""
+"다가오는 %1$s 출시의 일환으로, 초기 지원자들은 독점적인 %2$s와 확장된 Pro 액"
+"세스 권한을 받게 됩니다."
+
+#: includes/class-admin-banner.php:157
+msgid "To learn how the badge system works and how sites are verified,"
+msgstr "배지 시스템이 어떻게 작동하고 사이트가 어떻게 검증되는지 알아보려면,"
+
+#: includes/class-admin-banner.php:158
+msgid "👉 visit meacodes.com"
+msgstr "👉 meacodes.com을 방문하세요"
+
+#: includes/class-admin-banner.php:161
+msgid "This notice will hide for 24 hours once dismissed."
+msgstr "이 알림은 한 번 해제되면 24시간 동안 숨겨집니다."
+
+#: includes/class-admin-banner.php:165
+msgid "Meacodes Pro Badge"
+msgstr "Meacodes Pro 배지"
+
+#: includes/class-admin-banner.php:179
+msgid "Security check failed"
+msgstr "보안 검사 실패"
+
+#: includes/class-admin-banner.php:184
+msgid "Insufficient permissions"
+msgstr "권한 부족"
+
+#: includes/class-admin-banner.php:191
+msgid "Banner dismissed successfully"
+msgstr "배너가 성공적으로 닫혔습니다"
+
+#: includes/class-quickscan-admin.php:130
+msgid "Unable to get scan status:"
+msgstr "스캔 상태를 가져올 수 없습니다:"
+
+#: includes/class-quickscan-admin.php:133
+msgid "MeacodesQuickScan_Scheduler class not found"
+msgstr "MeacodesQuickScan_Scheduler 클래스를 찾을 수 없습니다"
+
+#: includes/class-quickscan-admin.php:138
+#: includes/class-quickscan-admin.php:237
+msgid "Error:"
+msgstr "오류:"
+
+#: includes/class-quickscan-admin.php:138
+msgid "Unable to load accessibility scan data:"
+msgstr "접근성 스캔 데이터를 로드할 수 없습니다:"
+
+#: includes/class-quickscan-admin.php:151
+msgid "Scan is currently running..."
+msgstr "스캔이 현재 실행 중입니다..."
+
+#: includes/class-quickscan-admin.php:153
+msgid "Please wait while we scan your website for accessibility issues."
+msgstr "웹사이트의 접근성 문제를 스캔하는 동안 기다려 주세요."
+
+#: includes/class-quickscan-admin.php:189
+msgid "View Details"
+msgstr "세부사항 보기"
+
+#: includes/class-quickscan-admin.php:203
+msgid "No Scan Results Yet"
+msgstr "아직 스캔 결과가 없습니다"
+
+#: includes/class-quickscan-admin.php:205
+msgid "Run your first accessibility scan to see results here."
+msgstr "여기서 결과를 보려면 첫 번째 접근성 스캔을 실행하세요."
+
+#: includes/class-quickscan-admin.php:211
+msgid "Error"
+msgstr "오류"
+
+#: includes/class-quickscan-admin.php:218
+msgid "Lightweight summary only."
+msgstr "경량 요약만 제공됩니다."
+
+#: includes/class-quickscan-admin.php:218
+msgid "Full page-by-page reports & fixes guides will be available in Pro v2."
+msgstr "전체 페이지별 보고서 및 수정 가이드는 Pro v2에서 제공됩니다."
+
+#: includes/class-quickscan-admin.php:222
+msgid "Read More / Join Airdrop"
+msgstr "더 읽기 / 에어드롭 참여"
+
+#: includes/class-quickscan-admin.php:237
+msgid "Unable to display accessibility scan widget."
+msgstr "접근성 스캔 위젯을 표시할 수 없습니다."
+
+#: includes/class-quickscan-admin.php:249
+#: includes/class-quickscan-scheduler.php:69
+#: includes/class-quickscan-scheduler.php:127
+msgid "You do not have permission to run scans."
+msgstr "스캔을 실행할 권한이 없습니다."
+
+#: includes/class-quickscan-admin.php:272
+msgid "Scan is running..."
+msgstr "스캔 실행 중..."
+
+#: includes/class-quickscan-admin.php:273
+msgid "Scan completed successfully!"
+msgstr "스캔이 성공적으로 완료되었습니다!"
+
+#. translators: %d is the number of images without alt text
+#: includes/class-quickscan-checks.php:64
+#, php-format
+msgid "%d images without alt text"
+msgstr "%d개의 대체 텍스트 없는 이미지"
+
+#. translators: %d is the number of form elements without labels
+#: includes/class-quickscan-checks.php:71
+#, php-format
+msgid "%d form elements without labels"
+msgstr "%d개의 라벨 없는 폼 요소"
+
+#. translators: %d is the number of missing language declarations
+#: includes/class-quickscan-checks.php:78
+#, php-format
+msgid "%d missing language declaration"
+msgstr "%d개의 누락된 언어 선언"
+
+#. translators: %d is the number of buttons without accessible names
+#: includes/class-quickscan-checks.php:85
+#, php-format
+msgid "%d buttons without accessible names"
+msgstr "%d개의 접근 가능한 이름 없는 버튼"
+
+#. translators: %d is the number of tables without proper headers
+#: includes/class-quickscan-checks.php:92
+#, php-format
+msgid "%d tables without proper headers"
+msgstr "%d개의 적절한 헤더 없는 테이블"
+
+#. translators: %d is the number of empty or unclear links
+#: includes/class-quickscan-checks.php:100
+#, php-format
+msgid "%d empty or unclear links"
+msgstr "%d개의 비어있거나 불분명한 링크"
+
+#. translators: %d is the number of heading structure issues
+#: includes/class-quickscan-checks.php:107
+#, php-format
+msgid "%d heading structure issues"
+msgstr "%d개의 제목 구조 문제"
+
+#. translators: %d is the number of missing skip links
+#: includes/class-quickscan-checks.php:114
+#, php-format
+msgid "%d missing skip links"
+msgstr "%d개의 누락된 건너뛰기 링크"
+
+#. translators: %d is the number of missing focus indicators
+#: includes/class-quickscan-checks.php:121
+#, php-format
+msgid "%d missing focus indicators"
+msgstr "%d개의 누락된 포커스 표시기"
+
+#. translators: %d is the number of missing landmark roles
+#: includes/class-quickscan-checks.php:128
+#, php-format
+msgid "%d missing landmark roles"
+msgstr "%d개의 누락된 랜드마크 역할"
+
+#. translators: %d is the number of form validation issues
+#: includes/class-quickscan-checks.php:135
+#, php-format
+msgid "%d form validation issues"
+msgstr "%d개의 폼 유효성 검사 문제"
+
+#. translators: %d is the number of potential color contrast issues
+#: includes/class-quickscan-checks.php:143
+#, php-format
+msgid "%d potential color contrast issues"
+msgstr "%d개의 잠재적 색상 대비 문제"
+
+#. translators: %d is the number of motion/animation issues
+#: includes/class-quickscan-checks.php:150
+#, php-format
+msgid "%d motion/animation issues"
+msgstr "%d개의 모션/애니메이션 문제"
+
+#. translators: %d is the number of text spacing issues
+#: includes/class-quickscan-checks.php:157
+#, php-format
+msgid "%d text spacing issues"
+msgstr "%d개의 텍스트 간격 문제"
+
+#: includes/class-quickscan-checks.php:551
+msgid "A-Level Issues"
+msgstr "A급 문제"
+
+#: includes/class-quickscan-checks.php:552
+msgid "Basic accessibility: Images, forms, language, buttons, tables"
+msgstr "기본 접근성: 이미지, 양식, 언어, 버튼, 테이블"
+
+#: includes/class-quickscan-checks.php:555
+msgid "AA-Level Issues"
+msgstr "AA급 문제"
+
+#: includes/class-quickscan-checks.php:556
+msgid "Enhanced accessibility: Links, headings, navigation, focus, landmarks"
+msgstr "향상된 접근성: 링크, 제목, 탐색, 포커스, 랜드마크"
+
+#: includes/class-quickscan-checks.php:559
+msgid "AAA-Level Issues"
+msgstr "AAA급 문제"
+
+#: includes/class-quickscan-checks.php:560
+msgid "Advanced accessibility: Contrast, motion, text spacing"
+msgstr "고급 접근성: 대비, 모션, 텍스트 간격"
+
+#: includes/class-quickscan-scheduler.php:65
+msgid "Invalid nonce."
+msgstr "잘못된 nonce."
+
+#: includes/class-quickscan-scheduler.php:73
+#: includes/class-quickscan-scheduler.php:132
+msgid "A scan is already running. Please wait for it to complete."
+msgstr "스캔이 이미 실행 중입니다. 완료될 때까지 기다려주세요."
+
+#: includes/class-quickscan-scheduler.php:156
+msgid "Scan failed to complete."
+msgstr "스캔 완료에 실패했습니다."
+
+#: meacodes-accessibility-tools.php:82
+msgid "Mea Accessibility"
+msgstr "Mea 접근성"
+
+#: meacodes-accessibility-tools.php:91 meacodes-accessibility-tools.php:92
+msgid "Settings"
+msgstr "설정"
